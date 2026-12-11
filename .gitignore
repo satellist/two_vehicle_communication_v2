@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# colcon / ROS 2 build outputs
+build/
+install/
+log/
+
+# 巢狀倉庫的 git 資料（推送時暫時改名用）
+.git_nested/

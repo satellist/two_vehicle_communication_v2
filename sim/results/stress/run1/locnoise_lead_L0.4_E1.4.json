@@ -1,0 +1,765 @@
+{
+ "name": "locnoise_lead_L0.4_E1.4",
+ "kw": {
+  "duration": 90.0,
+  "echo": "error",
+  "lead_args": {
+   "cruise_speed": "0.4",
+   "max_speed": "0.6"
+  },
+  "ego_args": {
+   "max_speed": "1.4"
+  },
+  "lead_car": {
+   "loc_noise_xy": 0.02,
+   "loc_drift_xy": 0.05,
+   "loc_noise_yaw": 0.017453292519943295
+  }
+ },
+ "triggers": [],
+ "post": {},
+ "strategy_mtime": 1796915409.0492737,
+ "strategy_mtime_iso": "2026-12-10 23:10:09",
+ "strategy_mtime_end": 1796915409.0492737,
+ "wall_s": 20.4,
+ "summary": {
+  "passes": 1,
+  "pass_starts": 3,
+  "collisions": [],
+  "first_collision_t": null,
+  "min_pair_m": 0.288,
+  "min_wall_ego": 0.046,
+  "min_wall_lead": 0.075,
+  "max_ego_v": 1.4,
+  "max_lead_v": 0.4,
+  "aborts": {
+   "lane_blocked:predicted_wall_clearance": 2,
+   "recover": 1
+  },
+  "distrust": {
+   "lead_off_line": 7,
+   "lead_speed_unsteady": 1
+  },
+  "decision_modes": {
+   "follow": 686,
+   "cruise": 123,
+   "pass": 72,
+   "return": 14
+  },
+  "longest_ego_stop_s": 0.0,
+  "ego_stops": [],
+  "permanent_stop": false,
+  "final_stop_from": null,
+  "node_errors": 0,
+  "triggers_fired": [],
+  "episodes": 1
+ },
+ "result": {
+  "passes": 1,
+  "pass_times": [
+   25.4
+  ],
+  "collisions": [],
+  "first_collision_t": null,
+  "min_pair_m": 0.288,
+  "min_wall_m": {
+   "lead": 0.075,
+   "ego": 0.046
+  },
+  "ego_dist_m": 48.33,
+  "lead_dist_m": 34.89,
+  "ego_d_max": 0.534,
+  "lead_d_max": 0.37,
+  "final_rel_m": 9.84,
+  "modes": {
+   "FOLLOW": 632,
+   "PASS": 72,
+   "RETURN": 14,
+   "CRUISE": 102
+  },
+  "stop_reasons": {},
+  "ego_blocked": {
+   "": 410
+  },
+  "lead_modes": {
+   "cruise": 410
+  },
+  "radio": {
+   "sent": 6084,
+   "lost": 118
+  },
+  "node_errors": [],
+  "compute_wall_ms": {
+   "select": 5.2
+  }
+ },
+ "events": [
+  {
+   "t0": 44.3,
+   "t1": 44.3,
+   "why": [
+    "ego_wall"
+   ],
+   "min_pair": 0.551,
+   "min_ego_wall": 0.046,
+   "min_lead_wall": 0.175,
+   "ego": {
+    "s": 9.6,
+    "d": 0.318,
+    "v": 1.4,
+    "steer": -0.263,
+    "wall": 0.046
+   },
+   "lead": {
+    "s": 0.55,
+    "d": -0.286,
+    "v": 0.4,
+    "steer": -0.177,
+    "wall": 0.175
+   },
+   "t_at": 44.3,
+   "decisions": [
+    {
+     "t": 40.34,
+     "mode": "follow",
+     "speed": 0.43,
+     "gap": 1.237,
+     "side": null,
+     "ego_s": 6.85,
+     "ego_d": 0.028,
+     "ego_v": 0.39,
+     "lead_s": 8.08,
+     "lead_d": 0.009,
+     "lead_v": 0.41,
+     "note": "",
+     "distrust": "",
+     "preview": {
+      "reason": "blocked",
+      "t": 1.8,
+      "gap": 0.86,
+      "lead_travel": 0.73,
+      "side": 1
+     },
+     "rejected": [
+      "-0.12,2.0@1.00:predicted_pair_clearance@0.9500000000000001"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 40.53,
+     "mode": "follow",
+     "speed": 0.43,
+     "gap": 1.233,
+     "side": null,
+     "ego_s": 6.92,
+     "ego_d": 0.036,
+     "ego_v": 0.42,
+     "lead_s": 8.16,
+     "lead_d": 0.008,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "",
+     "preview": {
+      "reason": "blocked",
+      "t": 1.8,
+      "gap": 0.85,
+      "lead_travel": 0.73,
+      "side": 1
+     },
+     "rejected": [
+      "-0.04,2.01@1.00:predicted_pair_clearance@0.9500000000000001"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 40.73,
+     "mode": "follow",
+     "speed": 0.46,
+     "gap": 1.286,
+     "side": null,
+     "ego_s": 7.01,
+     "ego_d": 0.027,
+     "ego_v": 0.42,
+     "lead_s": 8.29,
+     "lead_d": 0.023,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "",
+     "preview": {
+      "reason": "blocked",
+      "t": 2.0,
+      "gap": 0.86,
+      "lead_travel": 0.8,
+      "side": 1
+     },
+     "rejected": [
+      "0.04,2.02@1.00:predicted_pair_clearance@1.0"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 40.94,
+     "mode": "follow",
+     "speed": 0.43,
+     "gap": 1.255,
+     "side": null,
+     "ego_s": 7.07,
+     "ego_d": 0.032,
+     "ego_v": 0.43,
+     "lead_s": 8.32,
+     "lead_d": -0.01,
+     "lead_v": 0.39,
+     "note": "",
+     "distrust": "",
+     "preview": {
+      "reason": "blocked",
+      "t": 1.8,
+      "gap": 0.85,
+      "lead_travel": 0.71,
+      "side": 1
+     },
+     "rejected": [
+      "0.1,2.03@1.00:predicted_pair_clearance@0.9500000000000001"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 41.13,
+     "mode": "follow",
+     "speed": 0.43,
+     "gap": 1.242,
+     "side": null,
+     "ego_s": 7.17,
+     "ego_d": 0.031,
+     "ego_v": 0.43,
+     "lead_s": 8.41,
+     "lead_d": -0.007,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "",
+     "preview": {
+      "reason": "blocked",
+      "t": 1.7,
+      "gap": 0.86,
+      "lead_travel": 0.68,
+      "side": 1
+     },
+     "rejected": [
+      "0.2,2.04@1.00:predicted_pair_clearance@0.9500000000000001"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 41.34,
+     "mode": "follow",
+     "speed": 0.45,
+     "gap": 1.272,
+     "side": null,
+     "ego_s": 7.25,
+     "ego_d": 0.033,
+     "ego_v": 0.43,
+     "lead_s": 8.52,
+     "lead_d": -0.08,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "",
+     "preview": {
+      "reason": "blocked",
+      "t": 1.8,
+      "gap": 0.8,
+      "lead_travel": 0.72,
+      "side": 1
+     },
+     "rejected": [
+      "0.28,2.04@1.00:predicted_pair_clearance@1.05"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 41.54,
+     "mode": "follow",
+     "speed": 0.45,
+     "gap": 1.276,
+     "side": null,
+     "ego_s": 7.34,
+     "ego_d": 0.044,
+     "ego_v": 0.45,
+     "lead_s": 8.62,
+     "lead_d": -0.055,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "lead_off_line",
+     "preview": {
+      "reason": "lead_off_line"
+     },
+     "rejected": [
+      "0.38,2.05@1.00:predicted_pair_clearance@1.0"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 41.73,
+     "mode": "follow",
+     "speed": 0.39,
+     "gap": 1.186,
+     "side": null,
+     "ego_s": 7.43,
+     "ego_d": 0.049,
+     "ego_v": 0.46,
+     "lead_s": 8.62,
+     "lead_d": -0.072,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "lead_off_line",
+     "preview": {
+      "reason": "lead_off_line"
+     },
+     "rejected": [
+      "0.47,2.06@1.00:predicted_pair_clearance@0.9"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 41.94,
+     "mode": "follow",
+     "speed": 0.44,
+     "gap": 1.253,
+     "side": null,
+     "ego_s": 7.51,
+     "ego_d": 0.047,
+     "ego_v": 0.42,
+     "lead_s": 8.76,
+     "lead_d": -0.184,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "lead_off_line",
+     "preview": {
+      "reason": "lead_off_line"
+     },
+     "rejected": [
+      "0.54,2.07@1.00:predicted_pair_clearance@1.1"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 42.13,
+     "mode": "follow",
+     "speed": 0.44,
+     "gap": 1.247,
+     "side": null,
+     "ego_s": 7.6,
+     "ego_d": 0.042,
+     "ego_v": 0.42,
+     "lead_s": 8.84,
+     "lead_d": -0.167,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "lead_off_line",
+     "preview": {
+      "reason": "lead_off_line"
+     },
+     "rejected": [
+      "0.63,2.07@1.00:predicted_pair_clearance@1.05"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 42.34,
+     "mode": "follow",
+     "speed": 0.41,
+     "gap": 1.211,
+     "side": null,
+     "ego_s": 7.66,
+     "ego_d": 0.034,
+     "ego_v": 0.41,
+     "lead_s": 8.87,
+     "lead_d": -0.212,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "lead_off_line",
+     "preview": {
+      "reason": "lead_off_line"
+     },
+     "rejected": [
+      "0.69,2.07@1.00:predicted_pair_clearance@1.0"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 42.54,
+     "mode": "follow",
+     "speed": 0.4,
+     "gap": 1.209,
+     "side": null,
+     "ego_s": 7.76,
+     "ego_d": 0.044,
+     "ego_v": 0.43,
+     "lead_s": 8.97,
+     "lead_d": -0.23,
+     "lead_v": 0.39,
+     "note": "",
+     "distrust": "lead_off_line",
+     "preview": {
+      "reason": "lead_off_line"
+     },
+     "rejected": [
+      "0.79,2.07@1.00:predicted_pair_clearance@1.0"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 42.73,
+     "mode": "follow",
+     "speed": 0.4,
+     "gap": 1.208,
+     "side": null,
+     "ego_s": 7.84,
+     "ego_d": 0.036,
+     "ego_v": 0.42,
+     "lead_s": 9.05,
+     "lead_d": -0.207,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "lead_off_line",
+     "preview": {
+      "reason": "lead_off_line"
+     },
+     "rejected": [
+      "0.87,2.07@1.00:predicted_pair_clearance@0.9500000000000001"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 42.93,
+     "mode": "follow",
+     "speed": 0.38,
+     "gap": 1.177,
+     "side": null,
+     "ego_s": 7.93,
+     "ego_d": 0.051,
+     "ego_v": 0.42,
+     "lead_s": 9.11,
+     "lead_d": -0.246,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "lead_off_line",
+     "preview": {
+      "reason": "lead_off_line"
+     },
+     "rejected": [
+      "0.96,2.07@1.00:predicted_pair_clearance@0.9500000000000001"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 43.13,
+     "mode": "follow",
+     "speed": 0.4,
+     "gap": 1.19,
+     "side": null,
+     "ego_s": 8.0,
+     "ego_d": 0.045,
+     "ego_v": 0.39,
+     "lead_s": 9.19,
+     "lead_d": -0.241,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "lead_off_line",
+     "preview": {
+      "reason": "lead_off_line"
+     },
+     "rejected": [
+      "1.03,2.06@1.00:predicted_pair_clearance@0.9500000000000001"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 43.34,
+     "mode": "follow",
+     "speed": 0.44,
+     "gap": 1.261,
+     "side": null,
+     "ego_s": 8.07,
+     "ego_d": 0.046,
+     "ego_v": 0.4,
+     "lead_s": 0.12,
+     "lead_d": -0.265,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "lead_off_line",
+     "preview": {
+      "reason": "lead_off_line"
+     },
+     "rejected": [
+      "1.1,2.05@1.00:predicted_pair_clearance@1.05"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 43.54,
+     "mode": "pass",
+     "speed": 1.4,
+     "gap": 1.262,
+     "side": 1,
+     "ego_s": 8.16,
+     "ego_d": 0.023,
+     "ego_v": 0.42,
+     "lead_s": 0.21,
+     "lead_d": -0.289,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "",
+     "preview": {
+      "reason": "ok",
+      "t": 3.9,
+      "lead_travel": 1.77,
+      "top": 1.4,
+      "side": 1
+     },
+     "rejected": [
+      "1.19,2.04@1.00:predicted_pair_clearance@1.1"
+     ],
+     "need_speed": null
+    },
+    {
+     "t": 43.74,
+     "mode": "pass",
+     "speed": 1.4,
+     "gap": 1.283,
+     "side": 1,
+     "ego_s": 8.23,
+     "ego_d": 0.033,
+     "ego_v": 0.51,
+     "lead_s": 0.3,
+     "lead_d": -0.24,
+     "lead_v": 0.41,
+     "note": "",
+     "distrust": "",
+     "preview": {
+      "reason": "ok",
+      "t": 3.6,
+      "lead_travel": 1.47
+     },
+     "rejected": [],
+     "need_speed": null
+    },
+    {
+     "t": 43.94,
+     "mode": "pass",
+     "speed": 1.4,
+     "gap": 1.245,
+     "side": 1,
+     "ego_s": 8.37,
+     "ego_d": 0.071,
+     "ego_v": 1.0,
+     "lead_s": 0.4,
+     "lead_d": -0.266,
+     "lead_v": 0.39,
+     "note": "",
+     "distrust": "",
+     "preview": {
+      "reason": "ok",
+      "t": 3.3,
+      "lead_travel": 1.3
+     },
+     "rejected": [],
+     "need_speed": null
+    },
+    {
+     "t": 44.14,
+     "mode": "pass",
+     "speed": 1.4,
+     "gap": 1.145,
+     "side": 1,
+     "ego_s": 8.59,
+     "ego_d": 0.16,
+     "ego_v": 1.35,
+     "lead_s": 0.52,
+     "lead_d": -0.295,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "",
+     "preview": {
+      "reason": "ok",
+      "t": 3.2,
+      "lead_travel": 1.27
+     },
+     "rejected": [],
+     "need_speed": null
+    },
+    {
+     "t": 44.33,
+     "mode": "pass",
+     "speed": 0.36,
+     "gap": 0.996,
+     "side": 1,
+     "ego_s": 8.81,
+     "ego_d": 0.28,
+     "ego_v": 1.4,
+     "lead_s": 0.6,
+     "lead_d": -0.219,
+     "lead_v": 0.4,
+     "note": "lane_blocked:predicted_wall_clearance",
+     "distrust": "",
+     "preview": null,
+     "rejected": [
+      "2.56,1.03@1.40:predicted_wall_clearance@0.0",
+      "2.56,1.03@1.05:predicted_wall_clearance@0.0",
+      "2.56,1.03@0.70:predicted_wall_clearance@0.0",
+      "2.56,1.03@0.42:predicted_wall_clearance@0.0",
+      "2.56,1.03@0.36:predicted_wall_clearance@0.0"
+     ],
+     "need_speed": null
+    },
+    {
+     "t": 44.54,
+     "mode": "pass",
+     "speed": 0.7,
+     "gap": 0.84,
+     "side": 1,
+     "ego_s": 9.04,
+     "ego_d": 0.329,
+     "ego_v": 0.95,
+     "lead_s": 0.67,
+     "lead_d": -0.219,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "",
+     "preview": {
+      "reason": "ok",
+      "t": 3.0,
+      "lead_travel": 1.19
+     },
+     "rejected": [
+      "2.42,0.71@1.40:predicted_wall_clearance@0.05",
+      "2.42,0.71@1.05:predicted_wall_clearance@0.05"
+     ],
+     "need_speed": null
+    },
+    {
+     "t": 44.73,
+     "mode": "follow",
+     "speed": 0.1,
+     "gap": 0.769,
+     "side": null,
+     "ego_s": 9.17,
+     "ego_d": 0.318,
+     "ego_v": 0.52,
+     "lead_s": 0.73,
+     "lead_d": -0.19,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "",
+     "preview": {
+      "reason": "retry_wait"
+     },
+     "rejected": [
+      "2.01,1.48@1.00:predicted_pair_clearance@0.5"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 44.94,
+     "mode": "follow",
+     "speed": 0.11,
+     "gap": 0.783,
+     "side": null,
+     "ego_s": 0.06,
+     "ego_d": 0.342,
+     "ego_v": 0.31,
+     "lead_s": 0.85,
+     "lead_d": -0.207,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "",
+     "preview": {
+      "reason": "retry_wait"
+     },
+     "rejected": [
+      "2.06,1.39@1.00:predicted_pair_clearance@0.6000000000000001"
+     ],
+     "need_speed": 1.2
+    },
+    {
+     "t": 45.14,
+     "mode": "follow",
+     "speed": 0.12,
+     "gap": 0.792,
+     "side": null,
+     "ego_s": 0.08,
+     "ego_d": 0.344,
+     "ego_v": 0.13,
+     "lead_s": 0.87,
+     "lead_d": -0.246,
+     "lead_v": 0.4,
+     "note": "",
+     "distrust": "",
+     "preview": {
+      "reason": "retry_wait"
+     },
+     "rejected": [
+      "2.06,1.38@1.00:predicted_pair_clearance@0.7000000000000001"
+     ],
+     "need_speed": 1.2
+    }
+   ]
+  }
+ ],
+ "speed_table_log": [
+  "車道版策略：巡航 1.00 m/s，超車最高 1.40 m/s，並排時兩車中心至少相距 0.51 m；可以並排的路段：左側 s = 0.0 ~ 2.1 m",
+  "  前車 0.2 m/s → 後車超車用 1.0 m/s 以上：可以超",
+  "  前車 0.3 m/s → 後車超車用 1.0 m/s 以上：可以超",
+  "  前車 0.4 m/s → 後車超車用 1.2 m/s 以上：可以超",
+  "  前車 0.5 m/s → 後車超車要 1.6 m/s 以上，現在的上限 1.4：只會跟車（把速度上限調高才超得過）",
+  "  前車 0.6 m/s → 超不過（這張地圖的寬路段不夠長）：只會跟車",
+  "  前車 0.7 m/s → 超不過（這張地圖的寬路段不夠長）：只會跟車",
+  "  前車 0.8 m/s → 超不過（這張地圖的寬路段不夠長）：只會跟車"
+ ],
+ "timeline": [
+  "   0.53 follow      v=0.18 gap=+1.46 side=None ego(s=0.56,d=+0.01,v=0.00) lead(s=2.02,d=+0.15,v=0.00)  pv={'reason': 'lead_off_line'}",
+  "   2.74 follow      v=0.37 gap=+1.50 side=None ego(s=0.57,d=+0.02,v=0.00) lead(s=2.08,d=+0.10,v=0.16)  pv={'reason': 'lead_speed_unsteady'}",
+  "   3.14 cruise      v=1.00 gap=+1.56 side=None ego(s=0.57,d=+0.01,v=0.00) lead(s=2.14,d=+0.12,v=0.25)  pv={}",
+  "   5.24 follow      v=0.57 gap=+1.43 side=None ego(s=1.45,d=+0.05,v=1.00) lead(s=2.89,d=+0.00,v=0.40)  pv={'reason': 'lead_speed_unsteady'}",
+  "   7.13 follow      v=0.42 gap=+1.23 side=None ego(s=2.47,d=+0.03,v=0.46) lead(s=3.70,d=+0.08,v=0.40)  pv={'reason': 'blocked', 't': 1.6, 'gap': 0.9, 'lead_travel': 0.64, 'side': 1}",
+  "  20.84 follow      v=0.43 gap=+1.25 side=None ego(s=7.99,d=+0.03,v=0.43) lead(s=0.02,d=-0.24,v=0.40)  pv={'reason': 'confirming', 't': 3.7, 'lead_travel': 1.66, 'top': 1.4, 'side': 1}",
+  "  20.93 follow      v=0.45 gap=+1.27 side=None ego(s=8.03,d=+0.04,v=0.42) lead(s=0.09,d=-0.20,v=0.40)  pv={'reason': 'blocked', 't': 2.0, 'gap': 0.45, 'lead_travel': 0.81, 'side': 1}",
+  "  21.03 follow      v=0.45 gap=+1.28 side=None ego(s=8.08,d=+0.03,v=0.43) lead(s=0.15,d=-0.22,v=0.40)  pv={'reason': 'confirming', 't': 4.2, 'lead_travel': 1.88, 'top': 1.4, 'side': 1}",
+  "  21.13 pass        v=1.40 gap=+1.23 side=1 ego(s=8.12,d=+0.03,v=0.43) lead(s=0.13,d=-0.25,v=0.39)  pv={'reason': 'ok', 't': 3.7, 'lead_travel': 1.64, 'top': 1.4, 'side': 1}",
+  "  21.74 pass        v=1.40 gap=+1.07 side=1 ego(s=8.56,d=+0.18,v=1.36) lead(s=0.42,d=-0.23,v=0.40)  pv={}",
+  "  21.93 pass        v=0.36 gap=+0.89 side=1 ego(s=8.81,d=+0.29,v=1.40) lead(s=0.49,d=-0.21,v=0.40) lane_blocked:predicted_wall_clearance pv={}",
+  "  22.23 pass        v=1.40 gap=+0.63 side=1 ego(s=9.18,d=+0.34,v=0.96) lead(s=0.59,d=-0.25,v=0.40)  pv={}",
+  "  22.34 pass        v=1.40 gap=+0.67 side=1 ego(s=0.03,d=+0.35,v=0.61) lead(s=0.69,d=-0.26,v=0.40)  pv={'reason': 'ok', 't': 3.0, 'lead_travel': 1.2}",
+  "  22.53 pass        v=1.40 gap=+0.59 side=1 ego(s=0.15,d=+0.34,v=0.77) lead(s=0.74,d=-0.24,v=0.40)  pv={}",
+  "  25.73 return      v=1.00 gap=-0.91 side=1 ego(s=3.09,d=+0.34,v=1.39) lead(s=2.18,d=+0.12,v=0.40)  pv={}",
+  "  27.14 cruise      v=1.00 gap=-1.86 side=None ego(s=4.44,d=+0.01,v=1.00) lead(s=2.58,d=+0.10,v=0.40)  pv={}",
+  "  37.33 follow      v=0.63 gap=+1.52 side=None ego(s=5.28,d=+0.01,v=1.00) lead(s=6.81,d=-0.01,v=0.40)  pv={'reason': 'blocked', 't': 2.2, 'gap': 0.89, 'lead_travel': 0.88, 'side': 1}",
+  "  41.44 follow      v=0.47 gap=+1.31 side=None ego(s=7.29,d=+0.04,v=0.44) lead(s=8.60,d=-0.02,v=0.39)  pv={'reason': 'lead_off_line'}",
+  "  43.44 follow      v=0.44 gap=+1.26 side=None ego(s=8.11,d=+0.04,v=0.40) lead(s=0.16,d=-0.27,v=0.40)  pv={'reason': 'confirming', 't': 3.9, 'lead_travel': 1.75, 'top': 1.4, 'side': 1}",
+  "  43.54 pass        v=1.40 gap=+1.26 side=1 ego(s=8.16,d=+0.02,v=0.42) lead(s=0.21,d=-0.29,v=0.40)  pv={'reason': 'ok', 't': 3.9, 'lead_travel': 1.77, 'top': 1.4, 'side': 1}",
+  "  44.23 pass        v=0.70 gap=+1.04 side=1 ego(s=8.70,d=+0.22,v=1.39) lead(s=0.53,d=-0.23,v=0.40)  pv={}",
+  "  44.33 pass        v=0.36 gap=+1.00 side=1 ego(s=8.81,d=+0.28,v=1.40) lead(s=0.60,d=-0.22,v=0.40) lane_blocked:predicted_wall_clearance pv={}",
+  "  44.54 pass        v=0.70 gap=+0.84 side=1 ego(s=9.04,d=+0.33,v=0.95) lead(s=0.67,d=-0.22,v=0.40)  pv={'reason': 'ok', 't': 3.0, 'lead_travel': 1.19}",
+  "  44.64 follow      v=0.30 gap=+0.79 side=None ego(s=9.13,d=+0.34,v=0.61) lead(s=0.71,d=-0.21,v=0.40) recover pv={'reason': 'lane_closes', 't': 0.9, 'gap': 0.15, 'lead_travel': 0.36}",
+  "  44.73 follow      v=0.10 gap=+0.77 side=None ego(s=9.17,d=+0.32,v=0.52) lead(s=0.73,d=-0.19,v=0.40)  pv={'reason': 'retry_wait'}",
+  "  47.64 follow      v=0.44 gap=+1.25 side=None ego(s=0.77,d=+0.15,v=0.42) lead(s=2.02,d=-0.04,v=0.40)  pv={'reason': 'blocked', 't': 2.8, 'gap': 0.62, 'lead_travel': 1.12, 'side': 1}",
+  "  49.94 follow      v=0.38 gap=+1.17 side=None ego(s=1.69,d=+0.01,v=0.39) lead(s=2.85,d=+0.13,v=0.40)  pv={'reason': 'lead_off_line'}",
+  "  52.54 follow      v=0.42 gap=+1.24 side=None ego(s=2.67,d=+0.10,v=0.38) lead(s=3.91,d=+0.03,v=0.40)  pv={'reason': 'blocked', 't': 1.7, 'gap': 0.88, 'lead_travel': 0.67, 'side': 1}",
+  "  64.63 follow      v=0.39 gap=+1.20 side=None ego(s=7.47,d=+0.02,v=0.36) lead(s=8.66,d=-0.03,v=0.40)  pv={'reason': 'lead_off_line'}",
+  "  67.84 follow      v=0.45 gap=+1.26 side=None ego(s=8.75,d=+0.04,v=0.43) lead(s=0.80,d=-0.28,v=0.41)  pv={'reason': 'blocked', 't': 1.1, 'gap': 0.55, 'lead_travel': 0.45, 'side': 1}",
+  "  68.84 follow      v=0.43 gap=+1.24 side=None ego(s=9.15,d=+0.04,v=0.41) lead(s=1.18,d=-0.22,v=0.40)  pv={'reason': 'lane_closes', 't': 3.1, 'gap': 0.22, 'lead_travel': 1.24, 'side': 1}",
+  "  68.94 follow      v=0.43 gap=+1.24 side=None ego(s=9.21,d=+0.04,v=0.41) lead(s=1.24,d=-0.16,v=0.40)  pv={'reason': 'blocked', 't': 2.0, 'gap': 0.73, 'lead_travel': 0.81, 'side': 1}",
+  "  69.04 follow      v=0.43 gap=+1.23 side=None ego(s=0.03,d=+0.04,v=0.41) lead(s=1.26,d=-0.22,v=0.41)  pv={'reason': 'lane_closes', 't': 2.9, 'gap': 0.11, 'lead_travel': 1.18, 'side': 1}",
+  "  69.34 follow      v=0.43 gap=+1.23 side=None ego(s=0.15,d=+0.04,v=0.42) lead(s=1.38,d=-0.11,v=0.40)  pv={'reason': 'blocked', 't': 2.0, 'gap': 0.62, 'lead_travel': 0.81, 'side': 1}",
+  "  69.53 follow      v=0.43 gap=+1.24 side=None ego(s=0.23,d=+0.03,v=0.44) lead(s=1.47,d=-0.11,v=0.40)  pv={'reason': 'lane_closes', 't': 2.5, 'gap': 0.28, 'lead_travel': 1.01, 'side': 1}",
+  "  69.63 follow      v=0.40 gap=+1.20 side=None ego(s=0.28,d=+0.04,v=0.44) lead(s=1.48,d=-0.06,v=0.40)  pv={'reason': 'blocked', 't': 2.3, 'gap': 0.46, 'lead_travel': 0.93, 'side': 1}",
+  "  70.34 follow      v=0.42 gap=+1.23 side=None ego(s=0.55,d=+0.03,v=0.38) lead(s=1.78,d=-0.10,v=0.40)  pv={'reason': 'lane_closes', 't': 2.1, 'gap': 0.19, 'lead_travel': 0.84, 'side': 1}",
+  "  70.54 follow      v=0.46 gap=+1.28 side=None ego(s=0.64,d=+0.02,v=0.41) lead(s=1.92,d=-0.04,v=0.40)  pv={'reason': 'blocked', 't': 2.7, 'gap': 0.57, 'lead_travel': 1.08, 'side': 1}",
+  "  72.73 follow      v=0.41 gap=+1.21 side=None ego(s=1.55,d=+0.03,v=0.41) lead(s=2.76,d=+0.15,v=0.40)  pv={'reason': 'lead_off_line'}",
+  "  76.14 follow      v=0.45 gap=+1.26 side=None ego(s=2.84,d=+0.07,v=0.43) lead(s=4.10,d=-0.01,v=0.40)  pv={'reason': 'blocked', 't': 1.6, 'gap': 0.88, 'lead_travel': 0.64, 'side': 1}",
+  "  88.24 follow      v=0.46 gap=+1.28 side=None ego(s=7.70,d=+0.05,v=0.42) lead(s=8.98,d=-0.22,v=0.40)  pv={'reason': 'confirming', 't': 4.3, 'lead_travel': 1.95, 'top': 1.4, 'side': 1}",
+  "  88.34 follow      v=0.46 gap=+1.27 side=None ego(s=7.75,d=+0.03,v=0.42) lead(s=9.02,d=-0.20,v=0.40)  pv={'reason': 'blocked', 't': 1.9, 'gap': 0.57, 'lead_travel': 0.77, 'side': 1}",
+  "  88.43 follow      v=0.43 gap=+1.24 side=None ego(s=7.79,d=+0.05,v=0.44) lead(s=9.03,d=-0.24,v=0.41)  pv={'reason': 'confirming', 't': 3.9, 'lead_travel': 1.77, 'top': 1.4, 'side': 1}",
+  "  88.53 pass        v=1.40 gap=+1.19 side=1 ego(s=7.84,d=+0.04,v=0.45) lead(s=9.03,d=-0.23,v=0.40)  pv={'reason': 'ok', 't': 4.1, 'lead_travel': 1.84, 'top': 1.4, 'side': 1}",
+  "  89.14 pass        v=1.40 gap=+1.01 side=1 ego(s=8.28,d=+0.12,v=1.36) lead(s=0.07,d=-0.33,v=0.40)  pv={}"
+ ]
+}

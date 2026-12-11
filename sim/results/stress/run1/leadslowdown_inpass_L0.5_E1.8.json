@@ -1,0 +1,147 @@
+{
+ "name": "leadslowdown_inpass_L0.5_E1.8",
+ "kw": {
+  "duration": 90.0,
+  "echo": "error",
+  "lead_args": {
+   "cruise_speed": "0.5",
+   "max_speed": "0.6"
+  },
+  "ego_args": {
+   "max_speed": "1.8"
+  }
+ },
+ "triggers": [
+  {
+   "when": "pass",
+   "delay": 1.0,
+   "act": "config",
+   "data": {
+    "cruise_speed": 0.3
+   }
+  }
+ ],
+ "post": {},
+ "strategy_mtime": 1796915581.431256,
+ "strategy_mtime_iso": "2026-12-10 23:13:01",
+ "strategy_mtime_end": 1796915581.431256,
+ "wall_s": 19.3,
+ "summary": {
+  "passes": 3,
+  "pass_starts": 3,
+  "collisions": [],
+  "first_collision_t": null,
+  "min_pair_m": 0.251,
+  "min_wall_ego": 0.075,
+  "min_wall_lead": 0.125,
+  "max_ego_v": 1.8,
+  "max_lead_v": 0.5,
+  "aborts": {},
+  "distrust": {
+   "lead_off_line": 1,
+   "lead_speed_unsteady": 2
+  },
+  "decision_modes": {
+   "follow": 462,
+   "cruise": 258,
+   "pass": 104,
+   "return": 71
+  },
+  "longest_ego_stop_s": 0.0,
+  "ego_stops": [],
+  "permanent_stop": false,
+  "final_stop_from": null,
+  "node_errors": 0,
+  "triggers_fired": [
+   {
+    "t": 18.35,
+    "when": "pass",
+    "delay": 1.0,
+    "act": "config",
+    "data": {
+     "cruise_speed": 0.3
+    }
+   }
+  ],
+  "episodes": 0
+ },
+ "result": {
+  "passes": 3,
+  "pass_times": [
+   20.1,
+   50.1,
+   80.7
+  ],
+  "collisions": [],
+  "first_collision_t": null,
+  "min_pair_m": 0.251,
+  "min_wall_m": {
+   "lead": 0.125,
+   "ego": 0.075
+  },
+  "ego_dist_m": 61.37,
+  "lead_dist_m": 29.26,
+  "ego_d_max": 0.551,
+  "lead_d_max": 0.294,
+  "final_rel_m": 26.81,
+  "modes": {
+   "FOLLOW": 414,
+   "PASS": 104,
+   "RETURN": 71,
+   "CRUISE": 231
+  },
+  "stop_reasons": {},
+  "ego_blocked": {
+   "": 410
+  },
+  "lead_modes": {
+   "cruise": 410
+  },
+  "radio": {
+   "sent": 6088,
+   "lost": 132
+  },
+  "node_errors": [],
+  "compute_wall_ms": {
+   "select": 4.9
+  }
+ },
+ "events": [],
+ "speed_table_log": [
+  "車道版策略：巡航 1.00 m/s，超車最高 1.80 m/s，並排時兩車中心至少相距 0.51 m；可以並排的路段：左側 s = 0.0 ~ 2.1 m",
+  "  前車 0.2 m/s → 後車超車用 1.0 m/s 以上：可以超",
+  "  前車 0.3 m/s → 後車超車用 1.0 m/s 以上：可以超",
+  "  前車 0.4 m/s → 後車超車用 1.2 m/s 以上：可以超",
+  "  前車 0.5 m/s → 後車超車用 1.6 m/s 以上：可以超",
+  "  前車 0.6 m/s → 超不過（這張地圖的寬路段不夠長）：只會跟車",
+  "  前車 0.7 m/s → 超不過（這張地圖的寬路段不夠長）：只會跟車",
+  "  前車 0.8 m/s → 超不過（這張地圖的寬路段不夠長）：只會跟車"
+ ],
+ "timeline": [
+  "   0.53 follow      v=0.20 gap=+1.48 side=None ego(s=0.57,d=+0.02,v=0.00) lead(s=2.06,d=+0.13,v=0.00)  pv={'reason': 'lead_off_line'}",
+  "   2.74 follow      v=0.40 gap=+1.54 side=None ego(s=0.55,d=+0.02,v=0.00) lead(s=2.10,d=+0.14,v=0.16)  pv={'reason': 'lead_speed_unsteady'}",
+  "   3.04 cruise      v=1.00 gap=+1.59 side=None ego(s=0.55,d=+0.02,v=0.00) lead(s=2.15,d=+0.14,v=0.23)  pv={}",
+  "   5.74 follow      v=0.62 gap=+1.37 side=None ego(s=1.93,d=+0.04,v=1.00) lead(s=3.30,d=+0.01,v=0.50)  pv={'reason': 'lead_speed_unsteady'}",
+  "   7.44 follow      v=0.53 gap=+1.25 side=None ego(s=2.90,d=+0.12,v=0.54) lead(s=4.16,d=-0.00,v=0.49)  pv={'reason': 'blocked', 't': 1.6, 'gap': 0.89, 'lead_travel': 0.79, 'side': 1}",
+  "  16.83 follow      v=0.54 gap=+1.27 side=None ego(s=7.66,d=+0.02,v=0.56) lead(s=8.93,d=-0.20,v=0.50)  pv={'reason': 'lane_closes', 't': 4.1, 'gap': -0.57, 'lead_travel': 2.03, 'side': 1}",
+  "  17.24 follow      v=0.54 gap=+1.26 side=None ego(s=7.89,d=+0.03,v=0.54) lead(s=9.15,d=-0.24,v=0.50)  pv={'reason': 'confirming', 't': 3.7, 'lead_travel': 2.04, 'top': 1.8, 'side': 1}",
+  "  17.34 pass        v=1.67 gap=+1.27 side=1 ego(s=7.93,d=+0.03,v=0.55) lead(s=9.20,d=-0.24,v=0.50)  pv={'reason': 'ok', 't': 3.8, 'lead_travel': 2.11, 'top': 1.8, 'side': 1}",
+  "  17.93 pass        v=1.80 gap=+1.03 side=1 ego(s=8.46,d=+0.11,v=1.61) lead(s=0.28,d=-0.28,v=0.50)  pv={}",
+  "  20.53 return      v=1.00 gap=-0.92 side=1 ego(s=2.29,d=+0.56,v=1.24) lead(s=1.36,d=-0.12,v=0.30)  pv={}",
+  "  22.84 cruise      v=1.00 gap=-1.96 side=None ego(s=4.03,d=-0.01,v=1.00) lead(s=2.07,d=+0.01,v=0.30)  pv={}",
+  "  30.93 follow      v=0.62 gap=+1.67 side=None ego(s=2.78,d=+0.10,v=1.00) lead(s=4.45,d=-0.01,v=0.29)  pv={'reason': 'blocked', 't': 0.7, 'gap': 0.88, 'lead_travel': 0.21, 'side': 1}",
+  "  46.64 follow      v=0.29 gap=+1.20 side=None ego(s=8.01,d=+0.05,v=0.30) lead(s=9.21,d=-0.23,v=0.30)  pv={'reason': 'confirming', 't': 1.7, 'gap': 0.58, 'lead_travel': 0.51, 'top': 1.2, 'side': 1}",
+  "  46.74 pass        v=1.20 gap=+1.19 side=1 ego(s=8.04,d=+0.05,v=0.31) lead(s=0.01,d=-0.23,v=0.30)  pv={'reason': 'ok', 't': 4.3, 'lead_travel': 1.51, 'top': 1.2, 'side': 1}",
+  "  46.83 pass        v=1.20 gap=+1.16 side=1 ego(s=8.09,d=+0.05,v=0.30) lead(s=0.04,d=-0.22,v=0.30)  pv={'reason': 'blocked', 't': 1.7, 'gap': 0.54, 'lead_travel': 0.5}",
+  "  46.94 pass        v=1.20 gap=+1.19 side=1 ego(s=8.11,d=+0.05,v=0.36) lead(s=0.08,d=-0.24,v=0.30)  pv={'reason': 'ok', 't': 3.8, 'lead_travel': 1.13}",
+  "  47.33 pass        v=1.20 gap=+0.99 side=1 ego(s=8.41,d=+0.10,v=1.17) lead(s=0.19,d=-0.25,v=0.30)  pv={}",
+  "  50.34 return      v=1.00 gap=-0.91 side=1 ego(s=2.11,d=+0.54,v=1.20) lead(s=1.20,d=-0.19,v=0.30)  pv={}",
+  "  52.74 cruise      v=1.00 gap=-1.93 side=None ego(s=3.91,d=-0.01,v=1.00) lead(s=1.98,d=+0.00,v=0.29)  pv={}",
+  "  60.94 follow      v=0.62 gap=+1.66 side=None ego(s=2.72,d=+0.09,v=1.00) lead(s=4.38,d=+0.00,v=0.30)  pv={'reason': 'blocked', 't': 1.8, 'gap': 0.88, 'lead_travel': 0.53, 'side': 1}",
+  "  77.13 follow      v=0.30 gap=+1.20 side=None ego(s=8.03,d=+0.03,v=0.29) lead(s=0.01,d=-0.23,v=0.30)  pv={'reason': 'confirming', 't': 4.3, 'lead_travel': 1.51, 'top': 1.2, 'side': 1}",
+  "  77.23 pass        v=1.20 gap=+1.19 side=1 ego(s=8.06,d=+0.03,v=0.29) lead(s=0.03,d=-0.25,v=0.30)  pv={'reason': 'ok', 't': 4.0, 'lead_travel': 1.41, 'top': 1.2, 'side': 1}",
+  "  77.84 pass        v=1.20 gap=+1.01 side=1 ego(s=8.42,d=+0.10,v=1.16) lead(s=0.21,d=-0.26,v=0.30)  pv={}",
+  "  80.83 return      v=1.00 gap=-0.90 side=1 ego(s=2.12,d=+0.57,v=1.20) lead(s=1.22,d=-0.17,v=0.29)  pv={}",
+  "  83.23 cruise      v=1.00 gap=-1.91 side=None ego(s=3.89,d=+0.01,v=1.00) lead(s=1.99,d=-0.01,v=0.30)  pv={}"
+ ]
+}

@@ -1,0 +1,1613 @@
+{
+ "options": {
+  "maps": "map_20261203_1713_s06",
+  "lead": "0.2,0.3,0.4,0.5",
+  "ego": "1.0,1.4,1.8",
+  "seeds": "1,2,3,4",
+  "duration": "90",
+  "jobs": "8",
+  "tag": "s06_1713",
+  "sel": "{}"
+ },
+ "rows": [
+  {
+   "lead": 0.2,
+   "ego": 1.0,
+   "seed": 1,
+   "s0": 1.61,
+   "passes": 3,
+   "pass_times": [
+    12.2,
+    49.35,
+    63.4
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.187,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {
+    "pass_wait": 3
+   },
+   "modes": {
+    "FOLLOW": 387,
+    "PASS": 123,
+    "RETURN": 62,
+    "CRUISE": 245,
+    "STOP": 3
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 52.83,
+   "lead_dist": 17.51,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.4,
+   "seed": 1,
+   "s0": 1.61,
+   "passes": 3,
+   "pass_times": [
+    11.45,
+    51.75,
+    64.45
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.137,
+   "wall_ego": 0.075,
+   "wall_lead": 0.175,
+   "stops": {
+    "pass_wait": 26
+   },
+   "modes": {
+    "FOLLOW": 388,
+    "PASS": 104,
+    "RETURN": 59,
+    "CRUISE": 243,
+    "STOP": 26
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 52.86,
+   "lead_dist": 17.51,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.8,
+   "seed": 1,
+   "s0": 1.61,
+   "passes": 3,
+   "pass_times": [
+    11.05,
+    48.45,
+    61.4
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.18,
+   "wall_ego": 0.075,
+   "wall_lead": 0.181,
+   "stops": {
+    "pass_wait": 6
+   },
+   "modes": {
+    "FOLLOW": 415,
+    "PASS": 101,
+    "RETURN": 55,
+    "CRUISE": 243,
+    "STOP": 6
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 52.28,
+   "lead_dist": 17.51,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.0,
+   "seed": 1,
+   "s0": 1.61,
+   "passes": 3,
+   "pass_times": [
+    11.4,
+    38.15,
+    70.35
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.236,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "PASS": 139,
+    "RETURN": 49,
+    "CRUISE": 301,
+    "FOLLOW": 331
+   },
+   "notes": [],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 62.06,
+   "lead_dist": 26.22,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.4,
+   "seed": 1,
+   "s0": 1.61,
+   "passes": 3,
+   "pass_times": [
+    10.45,
+    33.85,
+    66.2
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.188,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {
+    "pass_wait": 2
+   },
+   "modes": {
+    "PASS": 105,
+    "RETURN": 49,
+    "CRUISE": 298,
+    "FOLLOW": 366,
+    "STOP": 2
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 62.55,
+   "lead_dist": 26.22,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.8,
+   "seed": 1,
+   "s0": 1.61,
+   "passes": 3,
+   "pass_times": [
+    10.55,
+    35.3,
+    65.65
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.138,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {
+    "pass_wait": 13
+   },
+   "modes": {
+    "PASS": 108,
+    "RETURN": 54,
+    "CRUISE": 292,
+    "FOLLOW": 353,
+    "STOP": 13
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 62.49,
+   "lead_dist": 26.22,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.0,
+   "seed": 1,
+   "s0": 1.61,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.578,
+   "wall_ego": 0.225,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 37.26,
+   "lead_dist": 34.89,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.4,
+   "seed": 1,
+   "s0": 1.61,
+   "passes": 1,
+   "pass_times": [
+    10.6
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.135,
+   "wall_ego": 0.155,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 624
+   },
+   "modes": {
+    "PASS": 38,
+    "RETURN": 22,
+    "CRUISE": 120,
+    "FOLLOW": 16,
+    "STOP": 624
+   },
+   "notes": [
+    "escape",
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 22.11,
+   "lead_dist": 34.89,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.8,
+   "seed": 1,
+   "s0": 1.61,
+   "passes": 1,
+   "pass_times": [
+    10.25
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.123,
+   "wall_ego": 0.025,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 618,
+    "follow_wait": 14
+   },
+   "modes": {
+    "PASS": 33,
+    "RETURN": 21,
+    "CRUISE": 119,
+    "FOLLOW": 15,
+    "STOP": 632
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 22.46,
+   "lead_dist": 34.89,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.0,
+   "seed": 1,
+   "s0": 1.61,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.527,
+   "wall_ego": 0.225,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 46.3,
+   "lead_dist": 43.53,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.4,
+   "seed": 1,
+   "s0": 1.61,
+   "passes": 2,
+   "pass_times": [
+    24.7,
+    45.6
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.214,
+   "wall_ego": 0.075,
+   "wall_lead": 0.155,
+   "stops": {
+    "yield": 105
+   },
+   "modes": {
+    "FOLLOW": 258,
+    "PASS": 105,
+    "RETURN": 40,
+    "CRUISE": 312,
+    "STOP": 105
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 65.38,
+   "lead_dist": 43.53,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.8,
+   "seed": 1,
+   "s0": 1.61,
+   "passes": 1,
+   "pass_times": [
+    23.55
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.133,
+   "wall_ego": 0.075,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 477,
+    "pass_wait": 2
+   },
+   "modes": {
+    "FOLLOW": 114,
+    "PASS": 57,
+    "STOP": 479,
+    "RETURN": 15,
+    "CRUISE": 155
+   },
+   "notes": [
+    "escape",
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 32.63,
+   "lead_dist": 43.53,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.0,
+   "seed": 2,
+   "s0": 5.92,
+   "passes": 3,
+   "pass_times": [
+    29.8,
+    43.85,
+    77.0
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.179,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {
+    "pass_wait": 7
+   },
+   "modes": {
+    "FOLLOW": 345,
+    "PASS": 169,
+    "STOP": 7,
+    "RETURN": 54,
+    "CRUISE": 245
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 55.17,
+   "lead_dist": 17.51,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.4,
+   "seed": 2,
+   "s0": 5.92,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.29,
+   "wall_ego": 0.175,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 606,
+    "follow_wait": 10
+   },
+   "modes": {
+    "FOLLOW": 190,
+    "PASS": 14,
+    "STOP": 616
+   },
+   "notes": [
+    "escape",
+    "lane_blocked",
+    "slowing_to_abort"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 6.34,
+   "lead_dist": 17.51,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.8,
+   "seed": 2,
+   "s0": 5.92,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.319,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 618
+   },
+   "modes": {
+    "FOLLOW": 183,
+    "PASS": 16,
+    "STOP": 618,
+    "CRUISE": 3
+   },
+   "notes": [
+    "escape",
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 6.46,
+   "lead_dist": 17.51,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.0,
+   "seed": 2,
+   "s0": 5.92,
+   "passes": 3,
+   "pass_times": [
+    25.25,
+    57.8,
+    90.0
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.271,
+   "wall_ego": 0.075,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 439,
+    "PASS": 151,
+    "RETURN": 30,
+    "CRUISE": 200
+   },
+   "notes": [],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 53.6,
+   "lead_dist": 26.22,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.4,
+   "seed": 2,
+   "s0": 5.92,
+   "passes": 3,
+   "pass_times": [
+    24.35,
+    52.95,
+    84.95
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.194,
+   "wall_ego": 0.075,
+   "wall_lead": 0.175,
+   "stops": {
+    "pass_wait": 1
+   },
+   "modes": {
+    "FOLLOW": 424,
+    "PASS": 120,
+    "RETURN": 45,
+    "CRUISE": 230,
+    "STOP": 1
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 57.69,
+   "lead_dist": 26.22,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.8,
+   "seed": 2,
+   "s0": 5.92,
+   "passes": 3,
+   "pass_times": [
+    22.6,
+    53.05,
+    85.6
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.161,
+   "wall_ego": 0.075,
+   "wall_lead": 0.175,
+   "stops": {
+    "pass_wait": 9
+   },
+   "modes": {
+    "FOLLOW": 404,
+    "PASS": 139,
+    "RETURN": 42,
+    "CRUISE": 226,
+    "STOP": 9
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 58.32,
+   "lead_dist": 26.22,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.0,
+   "seed": 2,
+   "s0": 5.92,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.523,
+   "wall_ego": 0.225,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 810,
+    "PASS": 10
+   },
+   "notes": [],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 37.72,
+   "lead_dist": 34.89,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.4,
+   "seed": 2,
+   "s0": 5.92,
+   "passes": 1,
+   "pass_times": [
+    19.9
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.085,
+   "wall_ego": 0.075,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 454,
+    "follow_wait": 29
+   },
+   "modes": {
+    "FOLLOW": 153,
+    "PASS": 47,
+    "RETURN": 14,
+    "CRUISE": 123,
+    "STOP": 483
+   },
+   "notes": [
+    "escape",
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 28.22,
+   "lead_dist": 34.89,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.8,
+   "seed": 2,
+   "s0": 5.92,
+   "passes": 3,
+   "pass_times": [
+    19.95,
+    44.15,
+    68.3
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.242,
+   "wall_ego": 0.075,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 286,
+    "PASS": 131,
+    "RETURN": 42,
+    "CRUISE": 361
+   },
+   "notes": [],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 72.05,
+   "lead_dist": 34.89,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.0,
+   "seed": 2,
+   "s0": 5.92,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.553,
+   "wall_ego": 0.225,
+   "wall_lead": 0.133,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 46.08,
+   "lead_dist": 43.53,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.4,
+   "seed": 2,
+   "s0": 5.92,
+   "passes": 1,
+   "pass_times": [
+    16.15
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.134,
+   "wall_ego": 0.116,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 559
+   },
+   "modes": {
+    "FOLLOW": 39,
+    "PASS": 57,
+    "RETURN": 13,
+    "CRUISE": 152,
+    "STOP": 559
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 28.5,
+   "lead_dist": 43.53,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.8,
+   "seed": 2,
+   "s0": 5.92,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.337,
+   "wall_ego": 0.075,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 764
+   },
+   "modes": {
+    "FOLLOW": 39,
+    "PASS": 17,
+    "STOP": 764
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 6.79,
+   "lead_dist": 43.53,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.0,
+   "seed": 3,
+   "s0": 9.15,
+   "passes": 4,
+   "pass_times": [
+    13.3,
+    27.1,
+    61.75,
+    75.75
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.166,
+   "wall_ego": 0.125,
+   "wall_lead": 0.155,
+   "stops": {
+    "pass_wait": 2
+   },
+   "modes": {
+    "FOLLOW": 245,
+    "PASS": 171,
+    "RETURN": 73,
+    "CRUISE": 329,
+    "STOP": 2
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 64.49,
+   "lead_dist": 17.51,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.4,
+   "seed": 3,
+   "s0": 9.15,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.344,
+   "wall_ego": 0.075,
+   "wall_lead": 0.199,
+   "stops": {
+    "yield": 777,
+    "pass_wait": 2
+   },
+   "modes": {
+    "FOLLOW": 22,
+    "PASS": 16,
+    "STOP": 779,
+    "CRUISE": 3
+   },
+   "notes": [
+    "escape",
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 3.56,
+   "lead_dist": 17.51,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.8,
+   "seed": 3,
+   "s0": 9.15,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.325,
+   "wall_ego": 0.175,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 756,
+    "follow_wait": 8
+   },
+   "modes": {
+    "FOLLOW": 39,
+    "PASS": 15,
+    "STOP": 764,
+    "CRUISE": 2
+   },
+   "notes": [
+    "escape",
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 3.37,
+   "lead_dist": 17.51,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.0,
+   "seed": 3,
+   "s0": 9.15,
+   "passes": 3,
+   "pass_times": [
+    15.0,
+    46.95,
+    79.2
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.276,
+   "wall_ego": 0.087,
+   "wall_lead": 0.181,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 326,
+    "PASS": 153,
+    "RETURN": 43,
+    "CRUISE": 298
+   },
+   "notes": [],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 61.7,
+   "lead_dist": 26.22,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.4,
+   "seed": 3,
+   "s0": 9.15,
+   "passes": 3,
+   "pass_times": [
+    14.15,
+    45.2,
+    75.0
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.131,
+   "wall_ego": 0.075,
+   "wall_lead": 0.175,
+   "stops": {
+    "pass_wait": 22
+   },
+   "modes": {
+    "FOLLOW": 321,
+    "PASS": 136,
+    "RETURN": 45,
+    "CRUISE": 296,
+    "STOP": 22
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 63.01,
+   "lead_dist": 26.22,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.8,
+   "seed": 3,
+   "s0": 9.15,
+   "passes": 3,
+   "pass_times": [
+    14.2,
+    42.6,
+    78.6
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.232,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 366,
+    "PASS": 114,
+    "RETURN": 42,
+    "CRUISE": 298
+   },
+   "notes": [],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 61.89,
+   "lead_dist": 26.22,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.0,
+   "seed": 3,
+   "s0": 9.15,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.555,
+   "wall_ego": 0.225,
+   "wall_lead": 0.181,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 37.5,
+   "lead_dist": 34.89,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.4,
+   "seed": 3,
+   "s0": 9.15,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.076,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 805
+   },
+   "modes": {
+    "PASS": 8,
+    "FOLLOW": 4,
+    "STOP": 805,
+    "CRUISE": 3
+   },
+   "notes": [
+    "escape",
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 3.6,
+   "lead_dist": 10.95,
+   "lead_modes": {
+    "cruise": 111,
+    "blocked": 299
+   }
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.8,
+   "seed": 3,
+   "s0": 9.15,
+   "passes": 2,
+   "pass_times": [
+    12.15,
+    36.4
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.205,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 324
+   },
+   "modes": {
+    "FOLLOW": 143,
+    "PASS": 84,
+    "RETURN": 27,
+    "CRUISE": 242,
+    "STOP": 324
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 46.58,
+   "lead_dist": 30.17,
+   "lead_modes": {
+    "cruise": 351,
+    "blocked": 59
+   }
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.0,
+   "seed": 3,
+   "s0": 9.15,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.567,
+   "wall_ego": 0.175,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 46.51,
+   "lead_dist": 43.53,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.4,
+   "seed": 3,
+   "s0": 9.15,
+   "passes": 3,
+   "pass_times": [
+    11.75,
+    33.6,
+    71.25
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.246,
+   "wall_ego": 0.075,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "PASS": 128,
+    "RETURN": 65,
+    "CRUISE": 471,
+    "FOLLOW": 156
+   },
+   "notes": [
+    "pass_window_missed"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 82.29,
+   "lead_dist": 43.53,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.8,
+   "seed": 3,
+   "s0": 9.15,
+   "passes": 2,
+   "pass_times": [
+    11.85,
+    33.4
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.189,
+   "wall_ego": 0.075,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 248
+   },
+   "modes": {
+    "PASS": 87,
+    "RETURN": 45,
+    "CRUISE": 316,
+    "FOLLOW": 124,
+    "STOP": 248
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 57.84,
+   "lead_dist": 43.53,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.0,
+   "seed": 4,
+   "s0": 3.77,
+   "passes": 3,
+   "pass_times": [
+    38.05,
+    51.85,
+    87.55
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.16,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {
+    "pass_wait": 9
+   },
+   "modes": {
+    "FOLLOW": 449,
+    "PASS": 136,
+    "STOP": 9,
+    "RETURN": 51,
+    "CRUISE": 175
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 46.81,
+   "lead_dist": 17.51,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.4,
+   "seed": 4,
+   "s0": 3.77,
+   "passes": 2,
+   "pass_times": [
+    38.9,
+    52.0
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.194,
+   "wall_ego": 0.046,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 36,
+    "pass_wait": 26
+   },
+   "modes": {
+    "FOLLOW": 461,
+    "PASS": 98,
+    "STOP": 62,
+    "RETURN": 35,
+    "CRUISE": 164
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 42.35,
+   "lead_dist": 17.51,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.8,
+   "seed": 4,
+   "s0": 3.77,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.326,
+   "wall_ego": 0.075,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 532,
+    "pass_wait": 3
+   },
+   "modes": {
+    "FOLLOW": 270,
+    "PASS": 15,
+    "STOP": 535
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 8.64,
+   "lead_dist": 17.51,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.0,
+   "seed": 4,
+   "s0": 3.77,
+   "passes": 2,
+   "pass_times": [
+    31.65,
+    64.5
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.264,
+   "wall_ego": 0.075,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 479,
+    "PASS": 110,
+    "RETURN": 29,
+    "CRUISE": 202
+   },
+   "notes": [
+    "pass_window_missed"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 51.2,
+   "lead_dist": 26.22,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.4,
+   "seed": 4,
+   "s0": 3.77,
+   "passes": 2,
+   "pass_times": [
+    30.5,
+    58.65
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.143,
+   "wall_ego": 0.116,
+   "wall_lead": 0.175,
+   "stops": {
+    "pass_wait": 4
+   },
+   "modes": {
+    "FOLLOW": 485,
+    "PASS": 103,
+    "RETURN": 30,
+    "CRUISE": 198,
+    "STOP": 4
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 52.99,
+   "lead_dist": 26.22,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.8,
+   "seed": 4,
+   "s0": 3.77,
+   "passes": 2,
+   "pass_times": [
+    30.6,
+    59.0
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.183,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {
+    "pass_wait": 3
+   },
+   "modes": {
+    "FOLLOW": 511,
+    "PASS": 78,
+    "RETURN": 27,
+    "CRUISE": 201,
+    "STOP": 3
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 50.77,
+   "lead_dist": 26.22,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.0,
+   "seed": 4,
+   "s0": 3.77,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.548,
+   "wall_ego": 0.199,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 37.18,
+   "lead_dist": 34.89,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.4,
+   "seed": 4,
+   "s0": 3.77,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.243,
+   "wall_ego": 0.075,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 686
+   },
+   "modes": {
+    "FOLLOW": 124,
+    "PASS": 10,
+    "STOP": 686
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 8.82,
+   "lead_dist": 15.83,
+   "lead_modes": {
+    "cruise": 172,
+    "blocked": 238
+   }
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.8,
+   "seed": 4,
+   "s0": 3.77,
+   "passes": 3,
+   "pass_times": [
+    24.65,
+    48.75,
+    73.1
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.243,
+   "wall_ego": 0.116,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 299,
+    "PASS": 116,
+    "RETURN": 42,
+    "CRUISE": 363
+   },
+   "notes": [],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 71.17,
+   "lead_dist": 34.89,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.0,
+   "seed": 4,
+   "s0": 3.77,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.54,
+   "wall_ego": 0.225,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 46.49,
+   "lead_dist": 43.53,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.4,
+   "seed": 4,
+   "s0": 3.77,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.327,
+   "wall_ego": 0.046,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 727
+   },
+   "modes": {
+    "FOLLOW": 76,
+    "PASS": 17,
+    "STOP": 727
+   },
+   "notes": [
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 9.06,
+   "lead_dist": 43.53,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.8,
+   "seed": 4,
+   "s0": 3.77,
+   "passes": 1,
+   "pass_times": [
+    19.45
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.112,
+   "wall_ego": 0.075,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 506,
+    "follow_wait": 10
+   },
+   "modes": {
+    "FOLLOW": 77,
+    "PASS": 58,
+    "RETURN": 14,
+    "CRUISE": 155,
+    "STOP": 516
+   },
+   "notes": [
+    "escape",
+    "lane_blocked"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713_s06",
+   "ego_dist": 30.61,
+   "lead_dist": 43.53,
+   "lead_modes": {
+    "cruise": 410
+   }
+  }
+ ]
+}

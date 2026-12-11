@@ -1,0 +1,119 @@
+{
+ "name": "seed3_s7.5_g2.5_L0.5_E1.8",
+ "kw": {
+  "duration": 90.0,
+  "echo": "error",
+  "lead_args": {
+   "cruise_speed": "0.5",
+   "max_speed": "0.6"
+  },
+  "ego_args": {
+   "max_speed": "1.8"
+  },
+  "seed": 3,
+  "lead_s0": 7.5,
+  "gap0": 2.5
+ },
+ "triggers": [],
+ "post": {},
+ "strategy_mtime": 1796932825.6099403,
+ "strategy_mtime_iso": "2026-12-11 04:00:25",
+ "strategy_mtime_end": 1796932825.6099403,
+ "wall_s": 26.3,
+ "summary": {
+  "passes": 0,
+  "pass_starts": 0,
+  "collisions": [],
+  "first_collision_t": null,
+  "min_pair_m": 0.558,
+  "min_wall_ego": 0.175,
+  "min_wall_lead": 0.175,
+  "max_ego_v": 1.0,
+  "max_lead_v": 0.5,
+  "aborts": {},
+  "distrust": {
+   "lead_stopped": 1,
+   "lead_speed_unsteady": 1
+  },
+  "decision_modes": {
+   "cruise": 74,
+   "follow": 822
+  },
+  "longest_ego_stop_s": 0.0,
+  "ego_stops": [],
+  "permanent_stop": false,
+  "final_stop_from": null,
+  "node_errors": 0,
+  "triggers_fired": [],
+  "episodes": 0
+ },
+ "result": {
+  "passes": 0,
+  "pass_times": [],
+  "collisions": [],
+  "first_collision_t": null,
+  "min_pair_m": 0.558,
+  "min_wall_m": {
+   "lead": 0.175,
+   "ego": 0.175
+  },
+  "ego_dist_m": 45.93,
+  "lead_dist_m": 43.53,
+  "ego_d_max": 0.163,
+  "lead_d_max": 0.299,
+  "final_rel_m": -1.23,
+  "modes": {
+   "FOLLOW": 820
+  },
+  "stop_reasons": {},
+  "ego_blocked": {
+   "": 410
+  },
+  "lead_modes": {
+   "cruise": 410
+  },
+  "radio": {
+   "sent": 6090,
+   "lost": 139
+  },
+  "node_errors": [],
+  "compute_wall_ms": {
+   "select": 6.7
+  }
+ },
+ "events": [],
+ "speed_table_log": [
+  "車道版策略：賽道一圈 9.2 m，巡航 1.00 m/s，超車最高 1.80 m/s，並排時兩車中心至少相距 0.48 m；可以並排的路段：左側 s = 0.1 ~ 2.2 m（長 2.1 m）",
+  "  前車 0.2 m/s → 後車超車用 1.0 m/s 以上：可以超",
+  "  前車 0.3 m/s → 後車超車用 1.2 m/s 以上：可以超",
+  "  前車 0.4 m/s → 後車超車用 1.4 m/s 以上：可以超",
+  "  前車 0.5 m/s → 超不過（這張地圖的寬路段不夠長）：只會跟車",
+  "  前車 0.6 m/s → 超不過（這張地圖的寬路段不夠長）：只會跟車",
+  "  前車 0.7 m/s → 超不過（這張地圖的寬路段不夠長）：只會跟車",
+  "  前車 0.8 m/s → 超不過（這張地圖的寬路段不夠長）：只會跟車",
+  "  前車 0.50 m/s 以上就只會跟車（再快也超不過）"
+ ],
+ "timeline": [
+  "   0.43 cruise      v=1.00 gap=+2.32 side=None ego(s=4.84,d=+0.05,v=0.00) lead(s=7.17,d=+0.05,v=0.00)  pv={}",
+  "   7.84 follow      v=0.62 gap=+1.37 side=None ego(s=8.23,d=+0.06,v=1.00) lead(s=0.39,d=-0.24,v=0.50)  pv={'reason': 'lane_closes', 't': 1.1, 'gap': 0.28, 'lead_travel': 0.62, 'side': 1}",
+  "   8.04 follow      v=0.58 gap=+1.32 side=None ego(s=8.40,d=+0.05,v=0.91) lead(s=0.51,d=-0.25,v=0.50)  pv={'reason': 'blocked', 't': 1.1, 'gap': 0.5, 'lead_travel': 0.63, 'side': 1}",
+  "  24.33 follow      v=0.56 gap=+1.28 side=None ego(s=7.50,d=+0.03,v=0.56) lead(s=8.78,d=-0.15,v=0.50)  pv={'reason': 'lane_closes', 't': 4.1, 'gap': -0.53, 'lead_travel': 2.18, 'side': 1}",
+  "  24.43 follow      v=0.56 gap=+1.28 side=None ego(s=7.55,d=+0.05,v=0.56) lead(s=8.83,d=-0.16,v=0.50)  pv={'reason': 'blocked', 't': 1.7, 'gap': 0.61, 'lead_travel': 0.88, 'side': 1}",
+  "  24.63 follow      v=0.54 gap=+1.25 side=None ego(s=7.67,d=+0.04,v=0.56) lead(s=8.92,d=-0.19,v=0.50)  pv={'reason': 'lane_closes', 't': 3.9, 'gap': -0.6, 'lead_travel': 2.09, 'side': 1}",
+  "  26.03 follow      v=0.54 gap=+1.25 side=None ego(s=8.39,d=+0.04,v=0.53) lead(s=0.43,d=-0.26,v=0.50)  pv={'reason': 'blocked', 't': 1.2, 'gap': 0.45, 'lead_travel': 0.69, 'side': 1}",
+  "  42.63 follow      v=0.54 gap=+1.25 side=None ego(s=7.59,d=+0.02,v=0.55) lead(s=8.84,d=-0.16,v=0.50)  pv={'reason': 'lane_closes', 't': 4.0, 'gap': -0.52, 'lead_travel': 2.13, 'side': 1}",
+  "  44.23 follow      v=0.52 gap=+1.23 side=None ego(s=8.42,d=+0.03,v=0.51) lead(s=0.43,d=-0.27,v=0.50)  pv={'reason': 'blocked', 't': 1.2, 'gap': 0.4, 'lead_travel': 0.7, 'side': 1}",
+  "  60.13 follow      v=0.54 gap=+1.26 side=None ego(s=7.16,d=+0.02,v=0.56) lead(s=8.42,d=-0.09,v=0.50)  pv={'reason': 'lane_closes', 't': 4.3, 'gap': -0.48, 'lead_travel': 2.56, 'side': 1}",
+  "  60.34 follow      v=0.55 gap=+1.26 side=None ego(s=7.26,d=+0.02,v=0.54) lead(s=8.53,d=-0.10,v=0.50)  pv={'reason': 'blocked', 't': 2.1, 'gap': 0.62, 'lead_travel': 1.09, 'side': 1}",
+  "  60.44 follow      v=0.54 gap=+1.25 side=None ego(s=7.32,d=+0.03,v=0.54) lead(s=8.57,d=-0.11,v=0.51)  pv={'reason': 'lane_closes', 't': 4.0, 'gap': -0.4, 'lead_travel': 2.38, 'side': 1}",
+  "  60.54 follow      v=0.52 gap=+1.24 side=None ego(s=7.39,d=+0.04,v=0.55) lead(s=8.62,d=-0.13,v=0.49)  pv={'reason': 'blocked', 't': 2.1, 'gap': 0.57, 'lead_travel': 1.08, 'side': 1}",
+  "  60.93 follow      v=0.54 gap=+1.26 side=None ego(s=7.58,d=+0.02,v=0.51) lead(s=8.83,d=-0.15,v=0.50)  pv={'reason': 'lane_closes', 't': 3.9, 'gap': -0.48, 'lead_travel': 2.08, 'side': 1}",
+  "  61.03 follow      v=0.54 gap=+1.26 side=None ego(s=7.63,d=+0.01,v=0.52) lead(s=8.89,d=-0.16,v=0.50)  pv={'reason': 'blocked', 't': 1.7, 'gap': 0.59, 'lead_travel': 0.87, 'side': 1}",
+  "  61.14 follow      v=0.54 gap=+1.25 side=None ego(s=7.69,d=+0.03,v=0.53) lead(s=8.94,d=-0.18,v=0.50)  pv={'reason': 'lane_closes', 't': 3.8, 'gap': -0.55, 'lead_travel': 2.05, 'side': 1}",
+  "  62.44 follow      v=0.54 gap=+1.25 side=None ego(s=8.35,d=+0.05,v=0.51) lead(s=0.38,d=-0.25,v=0.50)  pv={'reason': 'blocked', 't': 1.2, 'gap': 0.42, 'lead_travel': 0.69, 'side': 1}",
+  "  79.13 follow      v=0.54 gap=+1.27 side=None ego(s=7.58,d=+0.01,v=0.56) lead(s=8.85,d=-0.17,v=0.50)  pv={'reason': 'lane_closes', 't': 3.9, 'gap': -0.5, 'lead_travel': 2.07, 'side': 1}",
+  "  80.63 follow      v=0.54 gap=+1.26 side=None ego(s=8.34,d=+0.04,v=0.53) lead(s=0.39,d=-0.25,v=0.50)  pv={'reason': 'blocked', 't': 1.2, 'gap': 0.41, 'lead_travel': 0.68, 'side': 1}",
+  "  82.54 follow      v=0.54 gap=+1.25 side=None ego(s=0.19,d=+0.03,v=0.56) lead(s=1.44,d=-0.12,v=0.50)  pv={'reason': 'lane_closes', 't': 2.1, 'gap': 0.32, 'lead_travel': 1.1, 'side': 1}",
+  "  82.63 follow      v=0.54 gap=+1.27 side=None ego(s=0.23,d=+0.02,v=0.54) lead(s=1.50,d=-0.10,v=0.49)  pv={'reason': 'blocked', 't': 2.1, 'gap': 0.35, 'lead_travel': 1.08, 'side': 1}"
+ ]
+}

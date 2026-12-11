@@ -1,0 +1,1444 @@
+{
+ "options": {
+  "corridor": "true",
+  "jobs": "8",
+  "s": "3.5,6.0",
+  "gaps": "-0.05,0.0,0.03,0.06,0.09,0.12,0.15",
+  "yaws": "0,25,-25",
+  "sides": "1,-1"
+ },
+ "rows": [
+  {
+   "s": 3.5,
+   "gap": -0.05,
+   "side": 1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.195,
+   "collisions": [],
+   "lead_stops": [
+    5.6
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.15,
+   "ego_wall": 0.267
+  },
+  {
+   "s": 3.5,
+   "gap": 0.0,
+   "side": 1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.215,
+   "collisions": [],
+   "lead_stops": [
+    5.6
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.17,
+   "ego_wall": 0.199
+  },
+  {
+   "s": 3.5,
+   "gap": 0.03,
+   "side": 1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.221,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.19,
+   "ego_wall": 0.181
+  },
+  {
+   "s": 3.5,
+   "gap": 0.06,
+   "side": 1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.221,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.21,
+   "ego_wall": 0.133
+  },
+  {
+   "s": 3.5,
+   "gap": 0.09,
+   "side": 1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.224,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.23,
+   "ego_wall": 0.133
+  },
+  {
+   "s": 3.5,
+   "gap": 0.12,
+   "side": 1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.2,
+   "collisions": [],
+   "lead_stops": [
+    6.0
+   ],
+   "reasons": [
+    "正前方",
+    "正前方有障礙（已淨空，等一下再走）"
+   ],
+   "lead_dist": 1.27,
+   "ego_wall": 0.087
+  },
+  {
+   "s": 3.5,
+   "gap": 0.15,
+   "side": 1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.114,
+   "collisions": [],
+   "lead_stops": [
+    28.6
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 10.31,
+   "ego_wall": 0.075
+  },
+  {
+   "s": 3.5,
+   "gap": -0.05,
+   "side": 1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.208,
+   "collisions": [],
+   "lead_stops": [
+    5.6
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.15,
+   "ego_wall": 0.175
+  },
+  {
+   "s": 3.5,
+   "gap": 0.0,
+   "side": 1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.195,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.19,
+   "ego_wall": 0.175
+  },
+  {
+   "s": 3.5,
+   "gap": 0.03,
+   "side": 1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.184,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.23,
+   "ego_wall": 0.125
+  },
+  {
+   "s": 3.5,
+   "gap": 0.06,
+   "side": 1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.21,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.21,
+   "ego_wall": 0.125
+  },
+  {
+   "s": 3.5,
+   "gap": 0.09,
+   "side": 1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.213,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.23,
+   "ego_wall": 0.075
+  },
+  {
+   "s": 3.5,
+   "gap": 0.12,
+   "side": 1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.222,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.25,
+   "ego_wall": 0.075
+  },
+  {
+   "s": 3.5,
+   "gap": 0.15,
+   "side": 1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.218,
+   "collisions": [],
+   "lead_stops": [
+    6.0
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.27,
+   "ego_wall": 0.025
+  },
+  {
+   "s": 3.5,
+   "gap": -0.05,
+   "side": 1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.212,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.21,
+   "ego_wall": 0.329
+  },
+  {
+   "s": 3.5,
+   "gap": 0.0,
+   "side": 1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.221,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.23,
+   "ego_wall": 0.279
+  },
+  {
+   "s": 3.5,
+   "gap": 0.03,
+   "side": 1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.193,
+   "collisions": [],
+   "lead_stops": [
+    6.0
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.27,
+   "ego_wall": 0.267
+  },
+  {
+   "s": 3.5,
+   "gap": 0.06,
+   "side": 1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.171,
+   "collisions": [],
+   "lead_stops": [
+    6.0
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.31,
+   "ego_wall": 0.23
+  },
+  {
+   "s": 3.5,
+   "gap": 0.09,
+   "side": 1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.166,
+   "collisions": [],
+   "lead_stops": [
+    6.2
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.35,
+   "ego_wall": 0.199
+  },
+  {
+   "s": 3.5,
+   "gap": 0.12,
+   "side": 1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.149,
+   "collisions": [],
+   "lead_stops": [
+    6.2
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.41,
+   "ego_wall": 0.175
+  },
+  {
+   "s": 3.5,
+   "gap": 0.15,
+   "side": 1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.142,
+   "collisions": [],
+   "lead_stops": [
+    6.4
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.45,
+   "ego_wall": 0.155
+  },
+  {
+   "s": 3.5,
+   "gap": -0.05,
+   "side": -1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.16,
+   "collisions": [],
+   "lead_stops": [
+    5.6
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.11,
+   "ego_wall": 0.199
+  },
+  {
+   "s": 3.5,
+   "gap": 0.0,
+   "side": -1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.106,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.25,
+   "ego_wall": 0.133
+  },
+  {
+   "s": 3.5,
+   "gap": 0.03,
+   "side": -1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.098,
+   "collisions": [],
+   "lead_stops": [
+    6.0
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.27,
+   "ego_wall": 0.116
+  },
+  {
+   "s": 3.5,
+   "gap": 0.06,
+   "side": -1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.091,
+   "collisions": [],
+   "lead_stops": [
+    6.0
+   ],
+   "reasons": [
+    "正前方",
+    "正前方有障礙（已淨空，等一下再走）"
+   ],
+   "lead_dist": 1.33,
+   "ego_wall": 0.075
+  },
+  {
+   "s": 3.5,
+   "gap": 0.09,
+   "side": -1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.058,
+   "collisions": [],
+   "lead_stops": [
+    6.4,
+    19.2,
+    22.0,
+    24.6
+   ],
+   "reasons": [
+    "正前方",
+    "正前方有障礙（已淨空，等一下再走）"
+   ],
+   "lead_dist": 1.58,
+   "ego_wall": 0.046
+  },
+  {
+   "s": 3.5,
+   "gap": 0.12,
+   "side": -1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.113,
+   "collisions": [],
+   "lead_stops": [],
+   "reasons": [],
+   "lead_dist": 10.89,
+   "ego_wall": 0.046
+  },
+  {
+   "s": 3.5,
+   "gap": 0.15,
+   "side": -1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.089,
+   "collisions": [],
+   "lead_stops": [],
+   "reasons": [],
+   "lead_dist": 10.89,
+   "ego_wall": -0.025
+  },
+  {
+   "s": 3.5,
+   "gap": -0.05,
+   "side": -1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.104,
+   "collisions": [],
+   "lead_stops": [
+    5.8,
+    27.4
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.22,
+   "ego_wall": 0.23
+  },
+  {
+   "s": 3.5,
+   "gap": 0.0,
+   "side": -1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.108,
+   "collisions": [],
+   "lead_stops": [
+    6.4
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.43,
+   "ego_wall": 0.187
+  },
+  {
+   "s": 3.5,
+   "gap": 0.03,
+   "side": -1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.131,
+   "collisions": [],
+   "lead_stops": [
+    6.4
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.47,
+   "ego_wall": 0.175
+  },
+  {
+   "s": 3.5,
+   "gap": 0.06,
+   "side": -1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.131,
+   "collisions": [],
+   "lead_stops": [
+    6.4
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.49,
+   "ego_wall": 0.133
+  },
+  {
+   "s": 3.5,
+   "gap": 0.09,
+   "side": -1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.12,
+   "collisions": [],
+   "lead_stops": [
+    7.0
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.69,
+   "ego_wall": 0.116
+  },
+  {
+   "s": 3.5,
+   "gap": 0.12,
+   "side": -1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.073,
+   "collisions": [],
+   "lead_stops": [
+    7.6
+   ],
+   "reasons": [
+    "正前方",
+    "正前方有障礙（已淨空，等一下再走）"
+   ],
+   "lead_dist": 1.95,
+   "ego_wall": 0.075
+  },
+  {
+   "s": 3.5,
+   "gap": 0.15,
+   "side": -1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.084,
+   "collisions": [],
+   "lead_stops": [
+    7.2,
+    20.8,
+    24.8
+   ],
+   "reasons": [
+    "正前方",
+    "正前方有障礙（已淨空，等一下再走）"
+   ],
+   "lead_dist": 1.87,
+   "ego_wall": 0.075
+  },
+  {
+   "s": 3.5,
+   "gap": -0.05,
+   "side": -1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.193,
+   "collisions": [],
+   "lead_stops": [
+    5.6
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.11,
+   "ego_wall": 0.116
+  },
+  {
+   "s": 3.5,
+   "gap": 0.0,
+   "side": -1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.176,
+   "collisions": [],
+   "lead_stops": [
+    5.6
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.13,
+   "ego_wall": 0.046
+  },
+  {
+   "s": 3.5,
+   "gap": 0.03,
+   "side": -1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.17,
+   "collisions": [],
+   "lead_stops": [
+    5.6
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.13,
+   "ego_wall": 0.046
+  },
+  {
+   "s": 3.5,
+   "gap": 0.06,
+   "side": -1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.172,
+   "collisions": [],
+   "lead_stops": [
+    5.6
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.15,
+   "ego_wall": -0.025
+  },
+  {
+   "s": 3.5,
+   "gap": 0.09,
+   "side": -1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.131,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.25,
+   "ego_wall": -0.025
+  },
+  {
+   "s": 3.5,
+   "gap": 0.12,
+   "side": -1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.108,
+   "collisions": [],
+   "lead_stops": [
+    6.2
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.35,
+   "ego_wall": -0.025
+  },
+  {
+   "s": 3.5,
+   "gap": 0.15,
+   "side": -1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.086,
+   "collisions": [],
+   "lead_stops": [
+    6.2
+   ],
+   "reasons": [
+    "正前方",
+    "正前方有障礙（已淨空，等一下再走）"
+   ],
+   "lead_dist": 1.37,
+   "ego_wall": -0.025
+  },
+  {
+   "s": 6.0,
+   "gap": -0.05,
+   "side": 1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.225,
+   "collisions": [],
+   "lead_stops": [
+    6.0
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.29,
+   "ego_wall": 0.436
+  },
+  {
+   "s": 6.0,
+   "gap": 0.0,
+   "side": 1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.215,
+   "collisions": [],
+   "lead_stops": [
+    6.0
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.33,
+   "ego_wall": 0.402
+  },
+  {
+   "s": 6.0,
+   "gap": 0.03,
+   "side": 1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.222,
+   "collisions": [],
+   "lead_stops": [
+    6.0
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.33,
+   "ego_wall": 0.356
+  },
+  {
+   "s": 6.0,
+   "gap": 0.06,
+   "side": 1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.207,
+   "collisions": [],
+   "lead_stops": [
+    6.2
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.37,
+   "ego_wall": 0.356
+  },
+  {
+   "s": 6.0,
+   "gap": 0.09,
+   "side": 1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.119,
+   "collisions": [],
+   "lead_stops": [
+    6.4
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.47,
+   "ego_wall": 0.31
+  },
+  {
+   "s": 6.0,
+   "gap": 0.12,
+   "side": 1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.069,
+   "collisions": [],
+   "lead_stops": [
+    7.0
+   ],
+   "reasons": [
+    "正前方",
+    "正前方有障礙（已淨空，等一下再走）"
+   ],
+   "lead_dist": 9.74,
+   "ego_wall": 0.31
+  },
+  {
+   "s": 6.0,
+   "gap": 0.15,
+   "side": 1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.091,
+   "collisions": [],
+   "lead_stops": [],
+   "reasons": [],
+   "lead_dist": 10.89,
+   "ego_wall": 0.275
+  },
+  {
+   "s": 6.0,
+   "gap": -0.05,
+   "side": 1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.225,
+   "collisions": [],
+   "lead_stops": [
+    6.0
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.31,
+   "ego_wall": 0.527
+  },
+  {
+   "s": 6.0,
+   "gap": 0.0,
+   "side": 1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.212,
+   "collisions": [],
+   "lead_stops": [
+    6.2
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.35,
+   "ego_wall": 0.477
+  },
+  {
+   "s": 6.0,
+   "gap": 0.03,
+   "side": 1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.229,
+   "collisions": [],
+   "lead_stops": [
+    6.2
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.35,
+   "ego_wall": 0.436
+  },
+  {
+   "s": 6.0,
+   "gap": 0.06,
+   "side": 1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.226,
+   "collisions": [],
+   "lead_stops": [
+    6.2
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.37,
+   "ego_wall": 0.436
+  },
+  {
+   "s": 6.0,
+   "gap": 0.09,
+   "side": 1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.24,
+   "collisions": [],
+   "lead_stops": [
+    6.2
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.37,
+   "ego_wall": 0.387
+  },
+  {
+   "s": 6.0,
+   "gap": 0.12,
+   "side": 1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.23,
+   "collisions": [],
+   "lead_stops": [
+    6.2
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.39,
+   "ego_wall": 0.378
+  },
+  {
+   "s": 6.0,
+   "gap": 0.15,
+   "side": 1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.095,
+   "collisions": [],
+   "lead_stops": [
+    6.6
+   ],
+   "reasons": [
+    "正前方",
+    "正前方有障礙（已淨空，等一下再走）"
+   ],
+   "lead_dist": 1.53,
+   "ego_wall": 0.339
+  },
+  {
+   "s": 6.0,
+   "gap": -0.05,
+   "side": 1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.199,
+   "collisions": [],
+   "lead_stops": [
+    6.2
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.35,
+   "ego_wall": 0.422
+  },
+  {
+   "s": 6.0,
+   "gap": 0.0,
+   "side": 1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.176,
+   "collisions": [],
+   "lead_stops": [
+    6.2
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.41,
+   "ego_wall": 0.375
+  },
+  {
+   "s": 6.0,
+   "gap": 0.03,
+   "side": 1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.161,
+   "collisions": [],
+   "lead_stops": [
+    6.4
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.49,
+   "ego_wall": 0.325
+  },
+  {
+   "s": 6.0,
+   "gap": 0.06,
+   "side": 1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.16,
+   "collisions": [],
+   "lead_stops": [
+    6.6
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.51,
+   "ego_wall": 0.325
+  },
+  {
+   "s": 6.0,
+   "gap": 0.09,
+   "side": 1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.168,
+   "collisions": [],
+   "lead_stops": [
+    6.6
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.51,
+   "ego_wall": 0.279
+  },
+  {
+   "s": 6.0,
+   "gap": 0.12,
+   "side": 1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.165,
+   "collisions": [],
+   "lead_stops": [
+    6.6
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.57,
+   "ego_wall": 0.275
+  },
+  {
+   "s": 6.0,
+   "gap": 0.15,
+   "side": 1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.149,
+   "collisions": [],
+   "lead_stops": [
+    6.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.63,
+   "ego_wall": 0.225
+  },
+  {
+   "s": 6.0,
+   "gap": -0.05,
+   "side": -1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.197,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.19,
+   "ego_wall": 0.225
+  },
+  {
+   "s": 6.0,
+   "gap": 0.0,
+   "side": -1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.196,
+   "collisions": [],
+   "lead_stops": [
+    5.6
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.17,
+   "ego_wall": 0.175
+  },
+  {
+   "s": 6.0,
+   "gap": 0.03,
+   "side": -1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.198,
+   "collisions": [],
+   "lead_stops": [
+    5.6
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.17,
+   "ego_wall": 0.133
+  },
+  {
+   "s": 6.0,
+   "gap": 0.06,
+   "side": -1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.072,
+   "collisions": [],
+   "lead_stops": [
+    6.2
+   ],
+   "reasons": [
+    "正前方",
+    "正前方有障礙（已淨空，等一下再走）"
+   ],
+   "lead_dist": 1.37,
+   "ego_wall": 0.116
+  },
+  {
+   "s": 6.0,
+   "gap": 0.09,
+   "side": -1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.056,
+   "collisions": [],
+   "lead_stops": [
+    7.2
+   ],
+   "reasons": [
+    "正前方",
+    "正前方有障礙（已淨空，等一下再走）"
+   ],
+   "lead_dist": 1.81,
+   "ego_wall": 0.087
+  },
+  {
+   "s": 6.0,
+   "gap": 0.12,
+   "side": -1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.079,
+   "collisions": [],
+   "lead_stops": [],
+   "reasons": [],
+   "lead_dist": 10.89,
+   "ego_wall": 0.075
+  },
+  {
+   "s": 6.0,
+   "gap": 0.15,
+   "side": -1,
+   "yaw": 0.0,
+   "corridor": "true",
+   "min_pair": 0.102,
+   "collisions": [],
+   "lead_stops": [],
+   "reasons": [],
+   "lead_dist": 10.89,
+   "ego_wall": 0.025
+  },
+  {
+   "s": 6.0,
+   "gap": -0.05,
+   "side": -1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.065,
+   "collisions": [],
+   "lead_stops": [
+    6.0,
+    25.4
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.32,
+   "ego_wall": 0.175
+  },
+  {
+   "s": 6.0,
+   "gap": 0.0,
+   "side": -1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.073,
+   "collisions": [],
+   "lead_stops": [
+    6.4
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.49,
+   "ego_wall": 0.125
+  },
+  {
+   "s": 6.0,
+   "gap": 0.03,
+   "side": -1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.094,
+   "collisions": [],
+   "lead_stops": [
+    6.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.59,
+   "ego_wall": 0.125
+  },
+  {
+   "s": 6.0,
+   "gap": 0.06,
+   "side": -1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.106,
+   "collisions": [],
+   "lead_stops": [
+    7.0
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.67,
+   "ego_wall": 0.075
+  },
+  {
+   "s": 6.0,
+   "gap": 0.09,
+   "side": -1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.096,
+   "collisions": [],
+   "lead_stops": [
+    7.2
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.81,
+   "ego_wall": 0.075
+  },
+  {
+   "s": 6.0,
+   "gap": 0.12,
+   "side": -1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.088,
+   "collisions": [],
+   "lead_stops": [
+    7.4
+   ],
+   "reasons": [
+    "正前方",
+    "正前方有障礙（已淨空，等一下再走）"
+   ],
+   "lead_dist": 1.85,
+   "ego_wall": 0.025
+  },
+  {
+   "s": 6.0,
+   "gap": 0.15,
+   "side": -1,
+   "yaw": 25.0,
+   "corridor": "true",
+   "min_pair": 0.06,
+   "collisions": [],
+   "lead_stops": [
+    8.0,
+    15.2,
+    17.0
+   ],
+   "reasons": [
+    "正前方",
+    "正前方有障礙（已淨空，等一下再走）"
+   ],
+   "lead_dist": 2.2,
+   "ego_wall": 0.025
+  },
+  {
+   "s": 6.0,
+   "gap": -0.05,
+   "side": -1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.17,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.19,
+   "ego_wall": 0.133
+  },
+  {
+   "s": 6.0,
+   "gap": 0.0,
+   "side": -1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.161,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.23,
+   "ego_wall": 0.087
+  },
+  {
+   "s": 6.0,
+   "gap": 0.03,
+   "side": -1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.174,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.25,
+   "ego_wall": 0.025
+  },
+  {
+   "s": 6.0,
+   "gap": 0.06,
+   "side": -1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.16,
+   "collisions": [],
+   "lead_stops": [
+    5.8
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.25,
+   "ego_wall": 0.025
+  },
+  {
+   "s": 6.0,
+   "gap": 0.09,
+   "side": -1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.135,
+   "collisions": [],
+   "lead_stops": [
+    6.0
+   ],
+   "reasons": [
+    "正前方"
+   ],
+   "lead_dist": 1.33,
+   "ego_wall": -0.025
+  },
+  {
+   "s": 6.0,
+   "gap": 0.12,
+   "side": -1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.092,
+   "collisions": [],
+   "lead_stops": [
+    6.0,
+    22.8
+   ],
+   "reasons": [
+    "正前方",
+    "正前方有障礙（已淨空，等一下再走）"
+   ],
+   "lead_dist": 1.39,
+   "ego_wall": -0.025
+  },
+  {
+   "s": 6.0,
+   "gap": 0.15,
+   "side": -1,
+   "yaw": -25.0,
+   "corridor": "true",
+   "min_pair": 0.06,
+   "collisions": [],
+   "lead_stops": [
+    7.2
+   ],
+   "reasons": [
+    "正前方",
+    "正前方有障礙（已淨空，等一下再走）"
+   ],
+   "lead_dist": 1.77,
+   "ego_wall": -0.025
+  }
+ ]
+}

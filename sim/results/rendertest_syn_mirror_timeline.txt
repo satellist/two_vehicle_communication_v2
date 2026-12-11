@@ -1,0 +1,12 @@
+   0.53 follow      v=0.22 gap=+1.52 side=None ego(s=4.24,d=-0.01,v=0.00) lead(s=5.76,d=-0.14,v=0.00)  pv={'reason': 'lead_off_line'}
+   2.63 follow      v=0.39 gap=+1.58 side=None ego(s=4.24,d=-0.01,v=0.01) lead(s=5.83,d=-0.16,v=0.12)  pv={'reason': 'lead_speed_unsteady'}
+   2.94 cruise      v=1.00 gap=+1.62 side=None ego(s=4.25,d=+0.00,v=0.00) lead(s=5.86,d=-0.15,v=0.20)  pv={}
+   4.83 follow      v=0.60 gap=+1.62 side=None ego(s=4.72,d=+0.01,v=0.99) lead(s=6.35,d=-0.11,v=0.30)  pv={'reason': 'lead_speed_unsteady'}
+   6.83 follow      v=0.33 gap=+1.25 side=None ego(s=5.68,d=+0.02,v=0.36) lead(s=6.93,d=-0.01,v=0.30)  pv={'reason': 'blocked', 't': 1.7, 'gap': 0.86, 'lead_travel': 0.5, 'side': -1}
+  14.23 follow      v=0.32 gap=+1.23 side=None ego(s=7.97,d=+0.02,v=0.32) lead(s=9.19,d=+0.21,v=0.30)  pv={'reason': 'confirming', 't': 4.7, 'lead_travel': 1.79, 'top': 1.2, 'side': -1}
+  14.33 pass        v=1.40 gap=+1.23 side=-1 ego(s=8.00,d=+0.02,v=0.33) lead(s=0.02,d=+0.20,v=0.30)  pv={'reason': 'ok', 't': 4.4, 'lead_travel': 1.67, 'top': 1.4, 'side': -1}
+  14.94 pass        v=1.40 gap=+0.97 side=-1 ego(s=8.43,d=-0.06,v=1.32) lead(s=0.18,d=+0.24,v=0.30)  pv={}
+  17.13 return      v=1.00 gap=-0.92 side=-1 ego(s=1.82,d=-0.55,v=1.25) lead(s=0.90,d=+0.23,v=0.30)  pv={}
+  19.33 cruise      v=1.00 gap=-1.87 side=None ego(s=3.48,d=+0.03,v=1.00) lead(s=1.61,d=+0.07,v=0.29)  pv={}
+  27.33 follow      v=0.58 gap=+1.60 side=None ego(s=2.37,d=+0.01,v=1.00) lead(s=3.97,d=-0.01,v=0.30)  pv={'reason': 'blocked', 't': 1.7, 'gap': 0.85, 'lead_travel': 0.51, 'side': -1}
+{"passes": 1, "pass_times": [17.0], "collisions": [], "first_collision_t": null, "min_pair_m": 0.233, "min_wall_m": {"lead": 0.175, "ego": 0.133}, "ego_dist_m": 18.69, "lead_dist_m": 8.22, "ego_d_max": 0.393, "lead_d_max": 0.275, "final_rel_m": 8.73, "modes": {"FOLLOW": 90, "PASS": 28, "RETURN": 22, "CRUISE": 80}, "stop_reasons": {}, "ego_blocked": {"": 111}, "lead_modes": {"cruise": 111}, "radio": {"sent": 2011, "lost": 57}, "node_errors": [], "compute_wall_ms": {"select": 4.5}}

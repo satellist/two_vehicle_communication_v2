@@ -1,0 +1,30 @@
+地圖                          前車  後車  seed  超車  碰撞  兩車最近  後車離牆  前車離牆  停車 / 備註
+map_20261203_1713             0.3   1.0   1     2     0     0.249    0.025    0.175    {'yield': 185, 'pass_wait': 5} lane_blocked,recover 
+map_20261203_1713             0.3   1.8   1     3     0     0.213    0.025    0.175     lane_blocked 
+map_20261203_1713             0.5   1.0   1     0     0     0.547    0.175    0.175      
+map_20261203_1713             0.5   1.8   1     0     0     0.519    0.025    0.175    {'yield': 3} recover 
+map_20261203_1713             0.3   1.0   2     1     0     0.224    0.025    0.175    {'yield': 69, 'pass_wait': 3} lane_blocked,recover 
+map_20261203_1713             0.3   1.8   2     2     0     0.165    0.075    0.175    {'pass_wait': 1} lane_blocked 
+map_20261203_1713             0.5   1.0   2     0     0     0.553    0.199    0.175      
+map_20261203_1713             0.5   1.8   2     0     0     0.544    0.075    0.175     recover 
+map_20261203_1713             0.3   1.0   3     0     0     0.197    0.025    0.155    {'yield': 393, 'pass_wait': 9, 'follow_wait': 8} lane_blocked,recover 
+map_20261203_1713             0.3   1.8   3     1     0     0.213    0.025    0.175    {'yield': 220, 'pass_wait': 11} lane_blocked,recover 
+map_20261203_1713             0.5   1.0   3     0     0     0.532    0.225    0.175      
+map_20261203_1713             0.5   1.8   3     0     0     0.085    0.025    0.155    {'yield': 780, 'follow_wait': 28} lane_blocked,recover 
+map_20261203_1708             0.3   1.0   1     2     0     0.200    0.125    0.175      
+map_20261203_1708             0.3   1.8   1     2     0     0.119    0.125    0.175    {'pass_wait': 10} lane_blocked 
+map_20261203_1708             0.5   1.0   1     0     0     0.539    0.199    0.125      
+map_20261203_1708             0.5   1.8   1     3     0     0.186    0.025    0.125    {'yield': 3, 'pass_wait': 1} lane_blocked,recover 
+map_20261203_1708             0.3   1.0   2     3     0     0.174    0.125    0.175    {'pass_wait': 2} lane_blocked,pass_window_missed 
+map_20261203_1708             0.3   1.8   2     3     0     0.160    0.116    0.133    {'pass_wait': 8} lane_blocked 
+map_20261203_1708             0.5   1.0   2     0     0     0.547    0.199    0.175      
+map_20261203_1708             0.5   1.8   2     3     0     0.204    0.025    0.125    {'pass_wait': 4, 'yield': 2} lane_blocked,recover 
+map_20261203_1708             0.3   1.0   3     3     0     0.166    0.125    0.175    {'pass_wait': 1} lane_blocked 
+map_20261203_1708             0.3   1.8   3     3     0     0.117    0.075    0.175    {'pass_wait': 8} lane_blocked 
+map_20261203_1708             0.5   1.0   3     0     0     0.548    0.199    0.175      
+map_20261203_1708             0.5   1.8   3     2     0     0.219    0.125    0.125    {'pass_wait': 1} lane_blocked,pass_window_missed 
+
+每張地圖：格數、碰撞格數、超車總數、有超車的格數、兩車最近、後車離牆最近、前車離牆最近
+map_20261203_1713             12 格  碰撞 0  超車   9  有超車 5  兩車最近 0.085  後車離牆 0.025  前車離牆 0.155
+map_20261203_1708             12 格  碰撞 0  超車  24  有超車 9  兩車最近 0.117  後車離牆 0.025  前車離牆 0.125
+寫到 C:\Users\user\Desktop\two-vehicle-communication-main\sim\results\maps\grid_steerfix.json

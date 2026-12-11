@@ -1,0 +1,79 @@
+# 壓力測試結果
+
+66 / 110 個場景；每個 90 s。標記：**C** 碰撞、**P** 永久停住、**N** 兩車 < 0.15 m 或離牆 < 0.05 m
+
+| 場景 | 超車 | 開始超車 | 碰撞 | 最小兩車 m | 最小離牆 後/前 m | 後車最高 m/s | 最長停車 s | 放棄 / 註記 | 不信任 | 標記 | strategy.py mtime |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| seed2_s5_g1.2_L0.3_E1.0 | 1 | 1 | - | 0.25 | 0.125/0.175 | 1.0 | 0.0 | - | lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| seed3_s7.5_g2.5_L0.3_E1.0 | 2 | 2 | - | 0.257 | 0.155/0.133 | 1.0 | 0.0 | - | lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| seed4_s0.5_g1.6_L0.3_E1.0 | 1 | 1 | - | 0.27 | 0.125/0.175 | 1.0 | 0.0 | - | lead_off_line×2, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| locnoise_lead_L0.3_E1.0 | 1 | 2 | - | 0.232 | 0.125/0.155 | 1.0 | 0.0 | - | lead_off_line×4, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| locnoise_ego_L0.3_E1.0 | 1 | 2 | - | 0.15 | 0.116/0.155 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| locbias_lead_L0.3_E1.0 | 2 | 2 | - | 0.293 | 0.125/0.075 | 1.0 | 0.0 | - | lead_off_line×2, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| locbias_ego_L0.3_E1.0 | 2 | 2 | - | 0.189 | 0.116/0.175 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| slowservo_ego_L0.3_E1.0 | 0 | 1 | - | 0.22 | 0.125/0.155 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| slowmotor_ego_L0.3_E1.0 | 1 | 2 | - | 0.258 | 0.125/0.175 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| egofast8_L0.3_E1.0 | 1 | 1 | - | 0.211 | 0.175/0.175 | 1.08 | 0.0 | - | lead_off_line×2, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| egoslow8_L0.3_E1.0 | 1 | 2 | - | 0.267 | 0.125/0.175 | 0.93 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| leadfast10_L0.3_E1.0 | 2 | 2 | - | 0.232 | 0.125/0.175 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| leadslow10_L0.3_E1.0 | 2 | 2 | - | 0.264 | 0.116/0.155 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| leadspeedup_inpass_L0.3_E1.0 | 0 | 1 | - | 0.292 | 0.116/0.155 | 1.0 | 0.0 | keep_side×1, pass_window_missed×1 | lead_off_line×1, lead_speed_unsteady×2 | - | 2026-12-10 23:48:37 |
+| leadslowdown_inpass_L0.3_E1.0 | 1 | 1 | - | 0.253 | 0.125/0.175 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×2 | - | 2026-12-10 23:48:37 |
+| leadspeedup_t30_L0.3_E1.0 | 1 | 1 | - | 0.24 | 0.133/0.155 | 1.0 | 0.0 | - | lead_off_line×2, lead_speed_unsteady×2 | - | 2026-12-10 23:48:37 |
+| radioloss25_L0.3_E1.0 | 2 | 3 | - | 0.245 | 0.125/0.175 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| outage2.5_inpass_L0.3_E1.0 | 1 | 2 | - | 0.292 | 0.087/0.175 | 1.0 | 2.05 | - | lead_off_line×1, lead_speed_unsteady×2 | - | 2026-12-10 23:48:37 |
+| outage3_alongside_L0.3_E1.0 | 0 | 0 | - | 0.572 | 0.181/0.133 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| leadstop_approach_L0.3_E1.0 | 2 | 2 | - | 0.255 | 0.087/0.155 | 1.0 | 6.15 | - | lead_off_line×1, lead_speed_unsteady×3 | - | 2026-12-10 23:48:37 |
+| leadstop_alongside_L0.3_E1.0 | 1 | 1 | - | 0.256 | 0.125/0.175 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×3 | - | 2026-12-10 23:48:37 |
+| leadstop_perm_inpass_L0.3_E1.0 | 1 | 1 | - | 0.237 | 0.133/0.125 | 1.0 | 16.45 | - | lead_off_line×1, lead_speed_unsteady×2 | - | 2026-12-10 23:48:37 |
+| leadstuck_alongside_L0.3_E1.0 | 0 | 0 | - | 0.563 | 0.199/0.175 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| seed2_s5_g1.2_L0.4_E1.4 | 3 | 3 | - | 0.231 | 0.125/0.155 | 1.4 | 0.0 | - | lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| seed3_s7.5_g2.5_L0.4_E1.4 | 4 | 4 | - | 0.229 | 0.125/0.155 | 1.4 | 0.0 | - | lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| seed4_s0.5_g1.6_L0.4_E1.4 | 3 | 3 | - | 0.273 | 0.125/0.125 | 1.4 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| locnoise_lead_L0.4_E1.4 | 2 | 3 | - | 0.257 | 0.116/0.155 | 1.4 | 0.0 | lane_blocked:predicted_pair_clearance×1 | lead_off_line×5, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| locnoise_ego_L0.4_E1.4 | 3 | 4 | - | 0.136 | 0.025/0.175 | 1.4 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | N | 2026-12-10 23:48:37 |
+| locbias_lead_L0.4_E1.4 | 3 | 3 | - | 0.268 | 0.155/0.075 | 1.4 | 0.0 | - | lead_off_line×2, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| locbias_ego_L0.4_E1.4 | 3 | 4 | - | 0.156 | 0.087/0.133 | 1.4 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| slowservo_ego_L0.4_E1.4 | 2 | 3 | - | 0.088 | 0.046/0.175 | 1.4 | 12.8 (永久) | lane_blocked:predicted_wall_clearance×2, escape×6 | lead_off_line×1, lead_speed_unsteady×2 | PN | 2026-12-10 23:48:37 |
+| slowmotor_ego_L0.4_E1.4 | 3 | 3 | - | 0.246 | 0.125/0.175 | 1.4 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| egofast8_L0.4_E1.4 | 3 | 4 | - | 0.182 | 0.125/0.175 | 1.51 | 0.0 | - | lead_off_line×2, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| egoslow8_L0.4_E1.4 | 3 | 4 | - | 0.233 | 0.133/0.175 | 1.3 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| leadfast10_L0.4_E1.4 | 3 | 3 | - | 0.193 | 0.125/0.175 | 1.4 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| leadslow10_L0.4_E1.4 | 2 | 2 | - | 0.228 | 0.155/0.155 | 1.4 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| leadspeedup_inpass_L0.4_E1.4 | 0 | 1 | - | 0.232 | 0.116/0.155 | 1.4 | 0.0 | keep_side×1, pass_window_missed×1 | lead_off_line×1, lead_speed_unsteady×2 | - | 2026-12-10 23:48:37 |
+| leadslowdown_inpass_L0.4_E1.4 | 1 | 2 | - | 0.198 | 0.116/0.175 | 1.4 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×2 | - | 2026-12-10 23:48:37 |
+| leadspeedup_t30_L0.4_E1.4 | 0 | 0 | - | 0.555 | 0.199/0.155 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×2 | - | 2026-12-10 23:48:37 |
+| radioloss25_L0.4_E1.4 | 3 | 4 | - | 0.248 | 0.125/0.175 | 1.4 | 0.0 | - | lead_off_line×2, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| outage2.5_inpass_L0.4_E1.4 | 2 | 3 | - | 0.211 | 0.125/0.175 | 1.4 | 1.95 | - | lead_off_line×1, lead_speed_unsteady×2 | - | 2026-12-10 23:48:37 |
+| outage3_alongside_L0.4_E1.4 | 3 | 3 | - | 0.238 | 0.125/0.155 | 1.4 | 2.35 | - | lead_off_line×1, lead_speed_unsteady×2 | - | 2026-12-10 23:48:37 |
+| leadstop_approach_L0.4_E1.4 | 3 | 3 | - | 0.232 | 0.087/0.155 | 1.4 | 6.0 | - | lead_off_line×1, lead_speed_unsteady×3 | - | 2026-12-10 23:48:37 |
+| leadstop_alongside_L0.4_E1.4 | 2 | 2 | - | 0.249 | 0.133/0.133 | 1.4 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×3 | - | 2026-12-10 23:48:37 |
+| leadstop_perm_inpass_L0.4_E1.4 | 1 | 1 | - | 0.243 | 0.125/0.175 | 1.4 | 26.45 (永久) | - | lead_off_line×1, lead_speed_unsteady×2 | P | 2026-12-10 23:48:37 |
+| leadstuck_alongside_L0.4_E1.4 | 1 | 1 | - | 0.254 | 0.125/0.175 | 1.4 | 21.6 (永久) | - | lead_off_line×1, lead_speed_unsteady×3, lead_pose_jump×2 | P | 2026-12-10 23:48:37 |
+| seed2_s5_g1.2_L0.5_E1.8 | 0 | 0 | - | 0.546 | 0.199/0.155 | 1.0 | 0.0 | - | lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| seed3_s7.5_g2.5_L0.5_E1.8 | 0 | 0 | - | 0.576 | 0.181/0.125 | 1.0 | 0.0 | - | lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| seed4_s0.5_g1.6_L0.5_E1.8 | 0 | 0 | - | 0.558 | 0.175/0.175 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| locnoise_lead_L0.5_E1.8 | 0 | 1 | - | 0.389 | 0.181/0.075 | 1.0 | 0.0 | pass_window_missed×1 | lead_off_line×4, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| locnoise_ego_L0.5_E1.8 | 0 | 0 | - | 0.485 | 0.125/0.155 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| locbias_lead_L0.5_E1.8 | 0 | 0 | - | 0.515 | 0.175/0.075 | 1.0 | 0.0 | - | lead_off_line×5, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| locbias_ego_L0.5_E1.8 | 0 | 0 | - | 0.506 | 0.087/0.125 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| slowservo_ego_L0.5_E1.8 | 0 | 0 | - | 0.555 | 0.181/0.155 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| slowmotor_ego_L0.5_E1.8 | 0 | 0 | - | 0.553 | 0.181/0.125 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| egofast8_L0.5_E1.8 | 0 | 0 | - | 0.502 | 0.181/0.175 | 1.08 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| egoslow8_L0.5_E1.8 | 0 | 0 | - | 0.598 | 0.181/0.155 | 0.93 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| leadfast10_L0.5_E1.8 | 0 | 0 | - | 0.618 | 0.181/0.175 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| leadslow10_L0.5_E1.8 | 0 | 0 | - | 0.495 | 0.199/0.125 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| leadspeedup_inpass_L0.5_E1.8 | 0 | 0 | - | 0.548 | 0.181/0.175 | 1.0 | 0.0 | - | lead_off_line×2, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| leadslowdown_inpass_L0.5_E1.8 | 0 | 0 | - | 0.559 | 0.181/0.133 | 1.0 | 0.0 | - | lead_off_line×2, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| leadspeedup_t30_L0.5_E1.8 | 0 | 0 | - | 0.549 | 0.175/0.175 | 1.0 | 0.0 | - | lead_off_line×2, lead_speed_unsteady×2 | - | 2026-12-10 23:48:37 |
+| radioloss25_L0.5_E1.8 | 0 | 0 | - | 0.562 | 0.181/0.175 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| outage2.5_inpass_L0.5_E1.8 | 0 | 0 | - | 0.541 | 0.175/0.175 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| outage3_alongside_L0.5_E1.8 | 0 | 0 | - | 0.557 | 0.181/0.175 | 1.0 | 0.0 | - | lead_off_line×1, lead_speed_unsteady×1 | - | 2026-12-10 23:48:37 |
+| leadstop_approach_L0.5_E1.8 | 0 | 0 | - | 0.527 | 0.199/0.155 | 1.0 | 6.15 | - | lead_off_line×1, lead_speed_unsteady×3 | - | 2026-12-10 23:48:37 |
+
+## 事件
+
+- locnoise_ego_L0.4_E1.4 t=21.15~21.55 ['pair'] min_pair=0.136 ego={'s': 9.74, 'd': 0.154, 'v': 1.4, 'steer': -0.11, 'wall': 0.275} lead={'s': 0.22, 'd': -0.256, 'v': 0.4, 'steer': 0.038, 'wall': 0.175}
+- locnoise_ego_L0.4_E1.4 t=89.4~89.6 ['ego_wall'] min_pair=0.348 ego={'s': 9.51, 'd': 0.325, 'v': 1.4, 'steer': -0.176, 'wall': 0.025} lead={'s': 0.25, 'd': -0.223, 'v': 0.4, 'steer': 0.015, 'wall': 0.225}
+- slowservo_ego_L0.4_E1.4 t=70.9~71.05 ['ego_wall'] min_pair=0.953 ego={'s': 3.49, 'd': 0.361, 'v': 1.0, 'steer': -0.316, 'wall': 0.046} lead={'s': 1.99, 'd': -0.128, 'v': 0.4, 'steer': -0.419, 'wall': 0.646}
+- slowservo_ego_L0.4_E1.4 t=80.5~90.0 ['pair'] min_pair=0.088 ego={'s': 6.66, 'd': 0.187, 'v': 0.0, 'steer': 0.06, 'wall': 0.075} lead={'s': 6.11, 'd': -0.127, 'v': 0.0, 'steer': -0.0, 'wall': 0.436}

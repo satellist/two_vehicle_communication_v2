@@ -1,0 +1,744 @@
+{
+ "tag": "before",
+ "mode": "grid",
+ "options": {
+  "jobs": "8",
+  "reps": "5",
+  "lead": "0.2,0.3,0.4",
+  "ego": "1.0,1.4,1.8",
+  "seeds": "1,2,3"
+ },
+ "rows": [
+  {
+   "lead": 0.2,
+   "ego": 1.0,
+   "seed": 1,
+   "passes": 2,
+   "pass_times": [
+    24.15,
+    69.25
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.268,
+   "min_wall_m": {
+    "lead": 0.155,
+    "ego": 0.116
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.4,
+   "seed": 1,
+   "passes": 2,
+   "pass_times": [
+    23.2,
+    68.9
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.249,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.125
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.8,
+   "seed": 1,
+   "passes": 2,
+   "pass_times": [
+    23.9,
+    68.95
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.273,
+   "min_wall_m": {
+    "lead": 0.155,
+    "ego": 0.075
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.0,
+   "seed": 1,
+   "passes": 2,
+   "pass_times": [
+    48.8,
+    79.1
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.253,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.133
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.4,
+   "seed": 1,
+   "passes": 3,
+   "pass_times": [
+    17.3,
+    48.15,
+    77.85
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.229,
+   "min_wall_m": {
+    "lead": 0.155,
+    "ego": 0.125
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.8,
+   "seed": 1,
+   "passes": 3,
+   "pass_times": [
+    17.35,
+    47.1,
+    77.9
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.257,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.116
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.0,
+   "seed": 1,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.561,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.199
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.4,
+   "seed": 1,
+   "passes": 3,
+   "pass_times": [
+    15.05,
+    60.25,
+    82.6
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.212,
+   "min_wall_m": {
+    "lead": 0.155,
+    "ego": 0.075
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.8,
+   "seed": 1,
+   "passes": 4,
+   "pass_times": [
+    14.5,
+    36.85,
+    60.1,
+    82.2
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.259,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.116
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.0,
+   "seed": 2,
+   "passes": 2,
+   "pass_times": [
+    17.5,
+    63.25
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.28,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.125
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.4,
+   "seed": 2,
+   "passes": 2,
+   "pass_times": [
+    17.25,
+    62.9
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.273,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.075
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.8,
+   "seed": 2,
+   "passes": 2,
+   "pass_times": [
+    17.35,
+    63.25
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.23,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.125
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.0,
+   "seed": 2,
+   "passes": 2,
+   "pass_times": [
+    14.2,
+    44.7
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.265,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.116
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.4,
+   "seed": 2,
+   "passes": 3,
+   "pass_times": [
+    12.95,
+    43.05,
+    73.5
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.205,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.125
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.8,
+   "seed": 2,
+   "passes": 3,
+   "pass_times": [
+    13.3,
+    43.6,
+    73.25
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.206,
+   "min_wall_m": {
+    "lead": 0.155,
+    "ego": 0.116
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.0,
+   "seed": 2,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.547,
+   "min_wall_m": {
+    "lead": 0.155,
+    "ego": 0.181
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.4,
+   "seed": 2,
+   "passes": 4,
+   "pass_times": [
+    11.2,
+    34.25,
+    57.0,
+    79.6
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.231,
+   "min_wall_m": {
+    "lead": 0.125,
+    "ego": 0.125
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.8,
+   "seed": 2,
+   "passes": 4,
+   "pass_times": [
+    10.8,
+    33.45,
+    55.85,
+    78.65
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.203,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.125
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.0,
+   "seed": 3,
+   "passes": 2,
+   "pass_times": [
+    12.45,
+    58.05
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.278,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.116
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.4,
+   "seed": 3,
+   "passes": 2,
+   "pass_times": [
+    12.0,
+    57.05
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.265,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.116
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.8,
+   "seed": 3,
+   "passes": 2,
+   "pass_times": [
+    11.95,
+    57.4
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.279,
+   "min_wall_m": {
+    "lead": 0.125,
+    "ego": 0.116
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.0,
+   "seed": 3,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.563,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.199
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.4,
+   "seed": 3,
+   "passes": 3,
+   "pass_times": [
+    9.85,
+    40.05,
+    69.55
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.215,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.116
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.8,
+   "seed": 3,
+   "passes": 3,
+   "pass_times": [
+    9.9,
+    40.05,
+    70.45
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.249,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.116
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.0,
+   "seed": 3,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.529,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.181
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.4,
+   "seed": 3,
+   "passes": 2,
+   "pass_times": [
+    31.65,
+    54.5
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.239,
+   "min_wall_m": {
+    "lead": 0.125,
+    "ego": 0.125
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.8,
+   "seed": 3,
+   "passes": 3,
+   "pass_times": [
+    31.1,
+    53.25,
+    76.6
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.244,
+   "min_wall_m": {
+    "lead": 0.125,
+    "ego": 0.116
+   },
+   "node_errors": [],
+   "stop_reasons": {},
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  }
+ ]
+}

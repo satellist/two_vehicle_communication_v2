@@ -1,0 +1,52 @@
+{
+ "options": {
+  "maps": "map_20261203_1713",
+  "lead": "0.3",
+  "ego": "1.0",
+  "seeds": "2",
+  "duration": "90",
+  "jobs": "1",
+  "tag": "track_c_0_cell",
+  "sel": "{}",
+  "fix": "",
+  "ego_args": "{}",
+  "params": "{'steer_model':'ideal','servo_tau':0.0,'steer_delay_steps':0,'ego_brake':0.0,'stop_check':False}"
+ },
+ "rows": [
+  {
+   "lead": 0.3,
+   "ego": 1.0,
+   "seed": 2,
+   "s0": 5.92,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.427,
+   "wall_ego": 0.046,
+   "wall_lead": 0.175,
+   "stops": {
+    "yield": 314,
+    "pass_wait": 7
+   },
+   "modes": {
+    "FOLLOW": 463,
+    "PASS": 33,
+    "STOP": 321,
+    "CRUISE": 3
+   },
+   "notes": [
+    "lane_blocked",
+    "recover"
+   ],
+   "errors": [],
+   "map": "map_20261203_1713",
+   "ego_dist": 20.13,
+   "lead_dist": 26.22,
+   "lead_modes": {
+    "cruise": 410
+   },
+   "fix": ""
+  }
+ ]
+}

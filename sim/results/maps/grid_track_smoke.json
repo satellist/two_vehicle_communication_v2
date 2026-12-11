@@ -1,0 +1,55 @@
+{
+ "options": {
+  "maps": "map_20261203_1708",
+  "lead": "0.5",
+  "ego": "1.8",
+  "seeds": "1",
+  "duration": "90",
+  "jobs": "1",
+  "tag": "track_smoke",
+  "sel": "{}",
+  "fix": "",
+  "ego_args": "{}"
+ },
+ "rows": [
+  {
+   "lead": 0.5,
+   "ego": 1.8,
+   "seed": 1,
+   "s0": 1.62,
+   "passes": 3,
+   "pass_times": [
+    20.15,
+    42.5,
+    82.15
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.15,
+   "wall_ego": 0.025,
+   "wall_lead": 0.133,
+   "stops": {
+    "pass_wait": 3
+   },
+   "modes": {
+    "FOLLOW": 251,
+    "PASS": 116,
+    "STOP": 3,
+    "RETURN": 58,
+    "CRUISE": 392
+   },
+   "notes": [
+    "lane_blocked",
+    "recover"
+   ],
+   "errors": [],
+   "map": "map_20261203_1708",
+   "ego_dist": 75.87,
+   "lead_dist": 43.53,
+   "lead_modes": {
+    "cruise": 410
+   },
+   "fix": ""
+  }
+ ]
+}

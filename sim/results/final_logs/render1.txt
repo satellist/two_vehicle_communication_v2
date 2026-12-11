@@ -1,0 +1,5 @@
+[car_lead] Pure Pursuit 路線：C:\Users\user\Desktop\two-vehicle-communication-main\yahboom_20261210\20261210_car\map\map_20261210_1737_centerline_overtake.csv（後車超車地圖匯出的路線）
+[car_overtake] 地圖資產 C:\Users\user\Desktop\two-vehicle-communication-main\yahboom_20261210\20261210_car\map\overtake_maps\map_20261210_1737_cw_smooth\v1（SHA 915c00194c28…）
+[car_overtake] 前車用的路線：C:\Users\user\Desktop\two-vehicle-communication-main\yahboom_20261210\20261210_car\map\map_20261210_1737_centerline_overtake.csv（s = 8.3 ~ 1.6 m 往右靠最多 0.25 m，其餘走參考線）
+{"passes": 2, "pass_times": [18.0, 48.1], "collisions": [], "first_collision_t": null, "min_pair_m": 0.23, "min_wall_m": {"lead": 0.175, "ego": 0.125}, "ego_dist_m": 43.74, "lead_dist_m": 21.72, "ego_d_max": 0.473, "lead_d_max": 0.3, "final_rel_m": 18.56, "modes": {"FOLLOW": 375, "PASS": 81, "RETURN": 47, "CRUISE": 167}, "stop_reasons": {}, "ego_blocked": {"": 335}, "lead_modes": {"cruise": 335}, "radio": {"sent": 5067, "lost": 114}, "node_errors": [], "compute_wall_ms": {"select": 5.9}}
+saved to C:\Users\user\Desktop\two-vehicle-communication-main\sim\results frames 116

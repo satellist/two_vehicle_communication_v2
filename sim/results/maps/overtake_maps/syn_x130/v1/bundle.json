@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "scope": "vehicle_integration",
+  "frame_id": "map",
+  "map_id": "syn_x130",
+  "bundle_id": "v1",
+  "map_yaml": "syn_x130.yaml",
+  "geometry_id": "a67f5219981c3a8043b276f69f175c43680322e1764c521683d16f2c7f8d57fc",
+  "domain_id": "f7aadcccaa6188453d50d3ed10c1a5f385b5e8a6bea102f073e8da7760ef6dea",
+  "footprint_lookup": "footprint_lookup.npz",
+  "planning_report": "planning.json",
+  "domain_step_m": 0.005,
+  "file_hashes": {
+    "domain/domain.npz": "f7aadcccaa6188453d50d3ed10c1a5f385b5e8a6bea102f073e8da7760ef6dea",
+    "domain/metadata.json": "987b24c8d23224379823c48212fe2ef9171e1e49b45448edc494adcf131ae955",
+    "footprint_lookup.npz": "8f675ff807b6e996d603dbbbf6039665be557c8bac85dcfb2f892fbd22241c4c",
+    "geometry/boundaries.csv": "0f27ebe1c8a76b5b19caad86956089f7f62b9ba6a24d1eff1d040b3d9a1f3aef",
+    "geometry/centerline.csv": "07fe6e7e0f047df7586d86ae3ffd019443cececbb0a1723b1e9a13be0cea05ce",
+    "geometry/manifest.json": "e54ed7de485d169faa7a994d904596d5e40f2a1a837251121d979fad2e9f178e",
+    "geometry/reference_curve.json": "2020894e68627eea0920b416eb3b3fbd35a719b1018fa598d2f1b066c279ff72",
+    "geometry/validation.json": "f4d52ec7b13c730f5563b23e8713b96ac49dbcbb22f67320bcb3b9d078109939",
+    "geometry/validity.json": "79ace2b90d330f4857aa42137de166d6bcc271e48aba871e6e6e3ea321931c46",
+    "geometry/waypoints_ros.csv": "454b2528f9c206341583a4a356ee538ce87ff78904d0bc04a75b90d84e86ec5c",
+    "planning.json": "2ac0c49fc03a946d0df75d8260dad554580d830fe1605c658b624047b0a96046",
+    "syn_x130.pgm": "89f1d966ad758de4641080faa5a2499b64445eb0da65a76e82339175d9b837bb",
+    "syn_x130.yaml": "37f10935067273734f7bfd8c7d467a332d35616db2d4b3a64aea6a250433b717"
+  }
+}

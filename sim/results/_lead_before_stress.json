@@ -1,0 +1,131 @@
+{
+ "tag": "before",
+ "mode": "stress",
+ "options": {
+  "jobs": "8",
+  "reps": "5",
+  "lead": "0.2,0.3,0.4",
+  "ego": "1.0,1.4,1.8",
+  "seeds": "1,2,3"
+ },
+ "rows": [
+  {
+   "name": "slowservo_ego_L0.4_E1.4",
+   "rep": 0,
+   "passes": 3,
+   "collisions": [
+    "ego 撞牆"
+   ],
+   "min_pair_m": 0.055,
+   "min_wall_lead": 0.175,
+   "lead_modes": {
+    "cruise": 325,
+    "blocked": 85
+   }
+  },
+  {
+   "name": "slowservo_ego_L0.4_E1.4",
+   "rep": 1,
+   "passes": 2,
+   "collisions": [],
+   "min_pair_m": 0.076,
+   "min_wall_lead": 0.155,
+   "lead_modes": {
+    "cruise": 248,
+    "blocked": 162
+   }
+  },
+  {
+   "name": "slowservo_ego_L0.4_E1.4",
+   "rep": 2,
+   "passes": 1,
+   "collisions": [],
+   "min_pair_m": 0.066,
+   "min_wall_lead": 0.175,
+   "lead_modes": {
+    "cruise": 215,
+    "blocked": 195
+   }
+  },
+  {
+   "name": "slowservo_ego_L0.4_E1.4",
+   "rep": 3,
+   "passes": 2,
+   "collisions": [],
+   "min_pair_m": 0.267,
+   "min_wall_lead": 0.155,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "name": "slowservo_ego_L0.4_E1.4",
+   "rep": 4,
+   "passes": 1,
+   "collisions": [
+    "ego 撞牆"
+   ],
+   "min_pair_m": 0.128,
+   "min_wall_lead": 0.155,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "name": "slowservo_ego_L0.3_E1.0",
+   "rep": 0,
+   "passes": 0,
+   "collisions": [],
+   "min_pair_m": 0.557,
+   "min_wall_lead": 0.155,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "name": "slowservo_ego_L0.3_E1.0",
+   "rep": 1,
+   "passes": 2,
+   "collisions": [],
+   "min_pair_m": 0.26,
+   "min_wall_lead": 0.155,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "name": "slowservo_ego_L0.3_E1.0",
+   "rep": 2,
+   "passes": 1,
+   "collisions": [],
+   "min_pair_m": 0.27,
+   "min_wall_lead": 0.175,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "name": "slowservo_ego_L0.3_E1.0",
+   "rep": 3,
+   "passes": 2,
+   "collisions": [],
+   "min_pair_m": 0.043,
+   "min_wall_lead": 0.175,
+   "lead_modes": {
+    "cruise": 410
+   }
+  },
+  {
+   "name": "slowservo_ego_L0.3_E1.0",
+   "rep": 4,
+   "passes": 2,
+   "collisions": [],
+   "min_pair_m": 0.07,
+   "min_wall_lead": 0.175,
+   "lead_modes": {
+    "cruise": 289,
+    "blocked": 121
+   }
+  }
+ ]
+}

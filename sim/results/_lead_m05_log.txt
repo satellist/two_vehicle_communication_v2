@@ -1,0 +1,70 @@
+== grid（C:\Users\user\Desktop\two-vehicle-communication-main\sim\results\_lead_after_grid.json）
+  L0.2 E1.0 s1: passes=2 coll=[] min_pair=0.236 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.151 front=1.4
+  L0.2 E1.4 s1: passes=2 coll=[] min_pair=0.246 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.166 front=1.36
+  L0.2 E1.8 s1: passes=2 coll=[] min_pair=0.226 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.159 front=1.46
+  L0.3 E1.0 s1: passes=1 coll=[] min_pair=0.268 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.133 front=1.04
+  L0.3 E1.4 s1: passes=3 coll=[] min_pair=0.251 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.151 front=1.32
+  L0.3 E1.8 s1: passes=3 coll=[] min_pair=0.249 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.105 front=1.3
+  L0.4 E1.0 s1: passes=0 coll=[] min_pair=0.544 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.131 front=None
+  L0.4 E1.4 s1: passes=3 coll=[] min_pair=0.254 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.127 front=0.9
+  L0.4 E1.8 s1: passes=4 coll=[] min_pair=0.228 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.129 front=1.02
+  L0.2 E1.0 s2: passes=2 coll=[] min_pair=0.272 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.16 front=1.42
+  L0.2 E1.4 s2: passes=2 coll=[] min_pair=0.24 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.167 front=1.4
+  L0.2 E1.8 s2: passes=2 coll=[] min_pair=0.254 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.151 front=1.42
+  L0.3 E1.0 s2: passes=1 coll=[] min_pair=0.252 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.14 front=1.02
+  L0.3 E1.4 s2: passes=3 coll=[] min_pair=0.258 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.14 front=1.24
+  L0.3 E1.8 s2: passes=3 coll=[] min_pair=0.25 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.136 front=1.26
+  L0.4 E1.0 s2: passes=0 coll=[] min_pair=0.563 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.147 front=None
+  L0.4 E1.4 s2: passes=4 coll=[] min_pair=0.258 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.126 front=1.0
+  L0.4 E1.8 s2: passes=4 coll=[] min_pair=0.158 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.142 front=1.06
+  L0.2 E1.0 s3: passes=2 coll=[] min_pair=0.234 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.155 front=1.44
+  L0.2 E1.4 s3: passes=2 coll=[] min_pair=0.259 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.163 front=1.44
+  L0.2 E1.8 s3: passes=2 coll=[] min_pair=0.244 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.15 front=1.36
+  L0.3 E1.0 s3: passes=1 coll=[] min_pair=0.245 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.136 front=1.0
+  L0.3 E1.4 s3: passes=3 coll=[] min_pair=0.242 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.133 front=1.3
+  L0.3 E1.8 s3: passes=3 coll=[] min_pair=0.215 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.154 front=1.32
+  L0.4 E1.0 s3: passes=0 coll=[] min_pair=0.564 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.139 front=None
+  L0.4 E1.4 s3: passes=2 coll=[] min_pair=0.214 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.137 front=1.06
+  L0.4 E1.8 s3: passes=3 coll=[] min_pair=0.212 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.143 front=1.14
+  合計 27 次：碰撞 0；超車 59；最小車距 0.158；前車停車總次數 0
+== fault（C:\Users\user\Desktop\two-vehicle-communication-main\sim\results\_lead_after_fault.json）
+  快：後車定位跳動 0.4 m（14.5~15.5 s）: passes=3 coll=[] min_pair=0.132 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.123 front=1.1
+  快：後車定位跳動 0.4 m（14.5~15.5 s）: passes=3 coll=[] min_pair=0.086 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.077 front=1.18
+  快：後車定位跳動 0.4 m（14.5~15.5 s）: passes=3 coll=[] min_pair=0.182 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.123 front=1.06
+  快：後車定位跳動 0.4 m（14.5~15.5 s）: passes=1 coll=['ego 撞牆'] min_pair=0.233 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.14 front=None
+  快：後車定位跳動 0.4 m（14.5~15.5 s）: passes=3 coll=[] min_pair=0.188 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.133 front=1.1
+  合計 5 次：碰撞 1；超車 13；最小車距 0.086；前車停車總次數 0
+== stress（C:\Users\user\Desktop\two-vehicle-communication-main\sim\results\_lead_after_stress.json）
+  slowservo_ego_L0.4_E1.4: passes=2 coll=['ego 撞牆'] min_pair=0.106 lead_stops=None reasons=None modes={'cruise': 410} clear=None front=None
+  slowservo_ego_L0.4_E1.4: passes=3 coll=[] min_pair=0.197 lead_stops=None reasons=None modes={'cruise': 404, 'blocked': 6} clear=None front=None
+  slowservo_ego_L0.4_E1.4: passes=1 coll=['ego 撞牆'] min_pair=0.047 lead_stops=None reasons=None modes={'cruise': 325, 'blocked': 85} clear=None front=None
+  slowservo_ego_L0.4_E1.4: passes=2 coll=[] min_pair=0.22 lead_stops=None reasons=None modes={'cruise': 410} clear=None front=None
+  slowservo_ego_L0.4_E1.4: passes=2 coll=['ego 撞牆'] min_pair=0.223 lead_stops=None reasons=None modes={'cruise': 210, 'blocked': 200} clear=None front=None
+  slowservo_ego_L0.3_E1.0: passes=1 coll=[] min_pair=0.278 lead_stops=None reasons=None modes={'cruise': 410} clear=None front=None
+  slowservo_ego_L0.3_E1.0: passes=0 coll=[] min_pair=0.543 lead_stops=None reasons=None modes={'cruise': 410} clear=None front=None
+  slowservo_ego_L0.3_E1.0: passes=1 coll=[] min_pair=0.273 lead_stops=None reasons=None modes={'cruise': 410} clear=None front=None
+  slowservo_ego_L0.3_E1.0: passes=2 coll=[] min_pair=0.235 lead_stops=None reasons=None modes={'cruise': 287, 'blocked': 123} clear=None front=None
+  slowservo_ego_L0.3_E1.0: passes=0 coll=[] min_pair=0.552 lead_stops=None reasons=None modes={'cruise': 410} clear=None front=None
+  合計 10 次：碰撞 3；超車 14；最小車距 0.047；前車停車總次數 0
+== batch（C:\Users\user\Desktop\two-vehicle-communication-main\sim\results\_lead_after_batch.json）
+  基本（前車 0.30、後車上限 1.4）: passes=3 coll=[] min_pair=0.22 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.139 front=1.28
+  起點 s=1.0、seed 2: passes=2 coll=[] min_pair=0.225 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.152 front=1.32
+  起點 s=3.5、seed 3: passes=3 coll=[] min_pair=0.241 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.138 front=1.28
+  前車 0.25 m/s: passes=3 coll=[] min_pair=0.218 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.152 front=1.3
+  前車 0.50 m/s（太快：預期只跟車）: passes=0 coll=[] min_pair=0.565 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.129 front=None
+  後車上限只有 1.0（不夠快：預期只跟車）: passes=1 coll=[] min_pair=0.262 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.162 front=1.18
+  掉包 20%: passes=3 coll=[] min_pair=0.245 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.146 front=1.22
+  無線電中斷 3 s（超車途中 15.5~18.5 s）: passes=3 coll=[] min_pair=0.236 lead_stops=0 reasons={} modes={'cruise': 420, 'peer_stop': 19} clear=0.146 front=0.82
+  前車定位跳動 0.5 m（15~16 s）: passes=2 coll=[] min_pair=0.243 lead_stops=1 reasons={'定位跳動（一次跳了': 1} modes={'cruise': 424, 'blocked': 15} clear=0.131 front=1.3
+  前車定位卡住（12~15 s）: passes=0 coll=[] min_pair=0.566 lead_stops=1 reasons={'定位卡住：馬達在轉但定位的位置沒有變（重新定位後再啟用）': 1} modes={'cruise': 54, 'blocked': 385} clear=0.087 front=1.06
+  前車定位凍結（14~17 s）: passes=2 coll=[] min_pair=0.229 lead_stops=1 reasons={'定位失效（沒有': 1} modes={'cruise': 425, 'blocked': 14} clear=0.158 front=1.28
+  後車定位跳動 0.4 m（15.5~16.5 s，超車途中）: passes=2 coll=[] min_pair=0.231 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.125 front=1.34
+  快：基本（前車 0.40、後車上限 1.8）: passes=4 coll=[] min_pair=0.221 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.131 front=1.06
+  快：起點 s=2.0、seed 4: passes=3 coll=[] min_pair=0.236 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.134 front=1.0
+  快：掉包 20%: passes=4 coll=[] min_pair=0.168 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.139 front=1.06
+  快：無線電中斷 3 s（13~16 s）: passes=4 coll=[] min_pair=0.222 lead_stops=0 reasons={} modes={'cruise': 420, 'peer_stop': 19} clear=0.104 front=1.12
+  快：無線電中斷 0.4 s × 3（超車途中）: passes=4 coll=[] min_pair=0.21 lead_stops=0 reasons={} modes={'cruise': 421, 'peer_stop': 18} clear=0.133 front=1.08
+  快：前車定位跳動 0.5 m（14~15 s）: passes=4 coll=[] min_pair=0.238 lead_stops=1 reasons={'定位跳動（一次跳了': 1} modes={'cruise': 424, 'blocked': 15} clear=0.131 front=1.1
+  快：前車定位卡住（13~16 s）: passes=1 coll=[] min_pair=0.222 lead_stops=1 reasons={'定位卡住：馬達在轉但定位的位置沒有變（重新定位後再啟用）': 1} modes={'cruise': 60, 'blocked': 379} clear=0.158 front=None
+  快：後車定位跳動 0.4 m（14.5~15.5 s）: passes=1 coll=['ego 撞牆'] min_pair=0.187 lead_stops=0 reasons={} modes={'cruise': 439} clear=0.148 front=None
+  合計 20 次：碰撞 1；超車 49；最小車距 0.168；前車停車總次數 5

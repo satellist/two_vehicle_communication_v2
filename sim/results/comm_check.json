@@ -1,0 +1,442 @@
+{
+ "正常（掉包 2%、延遲 2~6 ms）": {
+  "新": {
+   "along_mm": {
+    "p50": 4.0,
+    "p99": 5.6,
+    "max": 6.0
+   },
+   "lateral_mm": {
+    "p50": 0.5,
+    "p99": 2.4,
+    "max": 3.6
+   },
+   "age_ms": {
+    "mean": 26.1,
+    "p99": 32.7
+   },
+   "no_data_pct": 0.0,
+   "longest_gap_ms": 20.0,
+   "decisions_per_s": 10.02,
+   "decision_period_ms": {
+    "p50": 100,
+    "p99": 110
+   },
+   "compute_ms": {
+    "select": 6.7
+   },
+   "stale_drop": 0,
+   "stops_from_inputs": {},
+   "strategy_stops": {},
+   "passes": 2,
+   "collisions": 0,
+   "min_pair_m": 0.245,
+   "min_wall_ego_m": 0.133
+  },
+  "舊": {
+   "along_mm": {
+    "p50": 4.1,
+    "p99": 5.6,
+    "max": 6.1
+   },
+   "lateral_mm": {
+    "p50": 1.5,
+    "p99": 5.2,
+    "max": 9.3
+   },
+   "age_ms": {
+    "mean": 26.1,
+    "p99": 32.8
+   },
+   "no_data_pct": 0.0,
+   "longest_gap_ms": 20.0,
+   "decisions_per_s": 10.02,
+   "decision_period_ms": {
+    "p50": 100,
+    "p99": 110
+   },
+   "compute_ms": {
+    "select": 6.4
+   },
+   "stale_drop": 0,
+   "stops_from_inputs": {},
+   "strategy_stops": {},
+   "passes": 2,
+   "collisions": 0,
+   "min_pair_m": 0.245,
+   "min_wall_ego_m": 0.133
+  }
+ },
+ "掉包 20%": {
+  "新": {
+   "along_mm": {
+    "p50": 4.1,
+    "p99": 5.7,
+    "max": 6.1
+   },
+   "lateral_mm": {
+    "p50": 0.5,
+    "p99": 2.0,
+    "max": 3.1
+   },
+   "age_ms": {
+    "mean": 26.4,
+    "p99": 34.1
+   },
+   "no_data_pct": 0.2,
+   "longest_gap_ms": 40.0,
+   "decisions_per_s": 10.02,
+   "decision_period_ms": {
+    "p50": 100,
+    "p99": 110
+   },
+   "compute_ms": {
+    "select": 6.4
+   },
+   "stale_drop": 0,
+   "stops_from_inputs": {},
+   "strategy_stops": {},
+   "passes": 2,
+   "collisions": 0,
+   "min_pair_m": 0.245,
+   "min_wall_ego_m": 0.133
+  },
+  "舊": {
+   "along_mm": {
+    "p50": 4.0,
+    "p99": 5.7,
+    "max": 6.1
+   },
+   "lateral_mm": {
+    "p50": 1.6,
+    "p99": 7.9,
+    "max": 11.9
+   },
+   "age_ms": {
+    "mean": 26.1,
+    "p99": 33.4
+   },
+   "no_data_pct": 1.58,
+   "longest_gap_ms": 180.0,
+   "decisions_per_s": 9.96,
+   "decision_period_ms": {
+    "p50": 100,
+    "p99": 110
+   },
+   "compute_ms": {
+    "select": 6.2
+   },
+   "stale_drop": 0,
+   "stops_from_inputs": {
+    "no_timely_plan": 3,
+    "odometry_pair_skew": 2,
+    "stale_or_mismatched_state": 1
+   },
+   "strategy_stops": {},
+   "passes": 2,
+   "collisions": 0,
+   "min_pair_m": 0.247,
+   "min_wall_ego_m": 0.133
+  }
+ },
+ "掉包 40%": {
+  "新": {
+   "along_mm": {
+    "p50": 4.2,
+    "p99": 5.8,
+    "max": 6.7
+   },
+   "lateral_mm": {
+    "p50": 0.5,
+    "p99": 2.3,
+    "max": 4.0
+   },
+   "age_ms": {
+    "mean": 26.0,
+    "p99": 33.0
+   },
+   "no_data_pct": 3.66,
+   "longest_gap_ms": 200.0,
+   "decisions_per_s": 9.9,
+   "decision_period_ms": {
+    "p50": 100,
+    "p99": 110
+   },
+   "compute_ms": {
+    "select": 6.7
+   },
+   "stale_drop": 0,
+   "stops_from_inputs": {
+    "no_timely_plan": 5,
+    "stale_or_mismatched_state": 1,
+    "missing_or_stale_odometry:opponent": 1
+   },
+   "strategy_stops": {},
+   "passes": 2,
+   "collisions": 0,
+   "min_pair_m": 0.246,
+   "min_wall_ego_m": 0.133
+  },
+  "舊": {
+   "along_mm": {
+    "p50": 4.1,
+    "p99": 5.7,
+    "max": 6.3
+   },
+   "lateral_mm": {
+    "p50": 1.8,
+    "p99": 10.2,
+    "max": 11.9
+   },
+   "age_ms": {
+    "mean": 25.9,
+    "p99": 33.0
+   },
+   "no_data_pct": 7.66,
+   "longest_gap_ms": 180.0,
+   "decisions_per_s": 9.65,
+   "decision_period_ms": {
+    "p50": 100,
+    "p99": 210
+   },
+   "compute_ms": {
+    "select": 7.6
+   },
+   "stale_drop": 0,
+   "stops_from_inputs": {
+    "no_timely_plan": 18,
+    "odometry_pair_skew": 13,
+    "stale_or_mismatched_state": 4
+   },
+   "strategy_stops": {},
+   "passes": 1,
+   "collisions": 0,
+   "min_pair_m": 0.236,
+   "min_wall_ego_m": 0.175
+  }
+ },
+ "延遲固定多 50 ms": {
+  "新": {
+   "along_mm": {
+    "p50": 2.1,
+    "p99": 5.6,
+    "max": 7.4
+   },
+   "lateral_mm": {
+    "p50": 0.4,
+    "p99": 2.0,
+    "max": 3.8
+   },
+   "age_ms": {
+    "mean": 70.4,
+    "p99": 82.5
+   },
+   "no_data_pct": 0.0,
+   "longest_gap_ms": 20.0,
+   "decisions_per_s": 10.02,
+   "decision_period_ms": {
+    "p50": 100,
+    "p99": 110
+   },
+   "compute_ms": {
+    "select": 6.5
+   },
+   "stale_drop": 0,
+   "stops_from_inputs": {},
+   "strategy_stops": {},
+   "passes": 2,
+   "collisions": 0,
+   "min_pair_m": 0.246,
+   "min_wall_ego_m": 0.133
+  },
+  "舊": {
+   "along_mm": {
+    "p50": 2.0,
+    "p99": 5.5,
+    "max": 7.1
+   },
+   "lateral_mm": {
+    "p50": 4.1,
+    "p99": 9.8,
+    "max": 13.1
+   },
+   "age_ms": {
+    "mean": 71.2,
+    "p99": 82.7
+   },
+   "no_data_pct": 1.12,
+   "longest_gap_ms": 60.0,
+   "decisions_per_s": 10.02,
+   "decision_period_ms": {
+    "p50": 100,
+    "p99": 110
+   },
+   "compute_ms": {
+    "select": 6.2
+   },
+   "stale_drop": 0,
+   "stops_from_inputs": {},
+   "strategy_stops": {},
+   "passes": 2,
+   "collisions": 0,
+   "min_pair_m": 0.246,
+   "min_wall_ego_m": 0.133
+  }
+ },
+ "延遲 2~80 ms 亂跳（會亂序）+ 掉包 5%": {
+  "新": {
+   "along_mm": {
+    "p50": 8.1,
+    "p99": 19.4,
+    "max": 21.1
+   },
+   "lateral_mm": {
+    "p50": 1.1,
+    "p99": 8.7,
+    "max": 13.7
+   },
+   "age_ms": {
+    "mean": 56.5,
+    "p99": 86.3
+   },
+   "no_data_pct": 0.81,
+   "longest_gap_ms": 80.0,
+   "decisions_per_s": 10.0,
+   "decision_period_ms": {
+    "p50": 100,
+    "p99": 110
+   },
+   "compute_ms": {
+    "select": 6.3
+   },
+   "stale_drop": 272,
+   "stops_from_inputs": {
+    "odometry_pair_skew": 1,
+    "no_timely_plan": 1
+   },
+   "strategy_stops": {},
+   "passes": 2,
+   "collisions": 0,
+   "min_pair_m": 0.24,
+   "min_wall_ego_m": 0.133
+  },
+  "舊": {
+   "along_mm": {
+    "p50": 8.6,
+    "p99": 19.6,
+    "max": 21.0
+   },
+   "lateral_mm": {
+    "p50": 2.8,
+    "p99": 10.1,
+    "max": 12.9
+   },
+   "age_ms": {
+    "mean": 59.2,
+    "p99": 84.1
+   },
+   "no_data_pct": 10.01,
+   "longest_gap_ms": 100.0,
+   "decisions_per_s": 9.87,
+   "decision_period_ms": {
+    "p50": 100,
+    "p99": 200
+   },
+   "compute_ms": {
+    "select": 6.3
+   },
+   "stale_drop": 262,
+   "stops_from_inputs": {
+    "odometry_pair_skew": 8,
+    "no_timely_plan": 8
+   },
+   "strategy_stops": {},
+   "passes": 2,
+   "collisions": 0,
+   "min_pair_m": 0.241,
+   "min_wall_ego_m": 0.133
+  }
+ },
+ "短暫中斷 0.3 s × 6": {
+  "新": {
+   "along_mm": {
+    "p50": 3.9,
+    "p99": 5.6,
+    "max": 6.3
+   },
+   "lateral_mm": {
+    "p50": 0.5,
+    "p99": 2.1,
+    "max": 3.4
+   },
+   "age_ms": {
+    "mean": 26.0,
+    "p99": 32.7
+   },
+   "no_data_pct": 2.54,
+   "longest_gap_ms": 240.0,
+   "decisions_per_s": 9.67,
+   "decision_period_ms": {
+    "p50": 100,
+    "p99": 390
+   },
+   "compute_ms": {
+    "select": 7.3
+   },
+   "stale_drop": 0,
+   "stops_from_inputs": {
+    "missing_or_stale_odometry:opponent": 6,
+    "ego=pose_gap; opponent=pose_gap": 6,
+    "no_timely_plan": 6
+   },
+   "strategy_stops": {
+    "follow_wait": 18
+   },
+   "passes": 1,
+   "collisions": 0,
+   "min_pair_m": 0.248,
+   "min_wall_ego_m": 0.133
+  },
+  "舊": {
+   "along_mm": {
+    "p50": 3.9,
+    "p99": 5.6,
+    "max": 6.0
+   },
+   "lateral_mm": {
+    "p50": 1.5,
+    "p99": 5.5,
+    "max": 10.3
+   },
+   "age_ms": {
+    "mean": 26.0,
+    "p99": 32.7
+   },
+   "no_data_pct": 2.89,
+   "longest_gap_ms": 280.0,
+   "decisions_per_s": 9.66,
+   "decision_period_ms": {
+    "p50": 100,
+    "p99": 390
+   },
+   "compute_ms": {
+    "select": 7.5
+   },
+   "stale_drop": 0,
+   "stops_from_inputs": {
+    "no_timely_plan": 7,
+    "missing_or_stale_odometry:opponent": 6,
+    "ego=pose_gap; opponent=pose_gap": 6,
+    "stale_or_mismatched_state": 1,
+    "odometry_pair_skew": 1
+   },
+   "strategy_stops": {
+    "follow_wait": 17
+   },
+   "passes": 1,
+   "collisions": 0,
+   "min_pair_m": 0.254,
+   "min_wall_ego_m": 0.133
+  }
+ }
+}

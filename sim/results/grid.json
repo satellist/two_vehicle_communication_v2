@@ -1,0 +1,1030 @@
+{
+ "options": {
+  "out": "results/grid.json",
+  "lead": "0.2,0.3,0.4,0.5,0.6",
+  "ego": "1.0,1.4,1.8",
+  "seeds": "1,2,3",
+  "duration": "90",
+  "jobs": "9",
+  "sel": "{}",
+  "s0": "6.0",
+  "ego_args": "{}",
+  "inset": "",
+  "map": "",
+  "maps_root": ""
+ },
+ "rows": [
+  {
+   "lead": 0.2,
+   "ego": 1.0,
+   "seed": 1,
+   "s0": 6.0,
+   "passes": 2,
+   "pass_times": [
+    24.1,
+    69.45
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.236,
+   "wall_ego": 0.133,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 563,
+    "PASS": 73,
+    "RETURN": 47,
+    "CRUISE": 137
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.4,
+   "seed": 1,
+   "s0": 6.0,
+   "passes": 2,
+   "pass_times": [
+    23.4,
+    68.85
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.241,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 576,
+    "PASS": 59,
+    "RETURN": 48,
+    "CRUISE": 137
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.8,
+   "seed": 1,
+   "s0": 6.0,
+   "passes": 2,
+   "pass_times": [
+    23.4,
+    68.85
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.241,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 576,
+    "PASS": 59,
+    "RETURN": 48,
+    "CRUISE": 137
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.0,
+   "seed": 1,
+   "s0": 6.0,
+   "passes": 2,
+   "pass_times": [
+    18.0,
+    79.4
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.23,
+   "wall_ego": 0.155,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 519,
+    "PASS": 93,
+    "RETURN": 42,
+    "CRUISE": 166
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.4,
+   "seed": 1,
+   "s0": 6.0,
+   "passes": 3,
+   "pass_times": [
+    18.0,
+    48.1,
+    78.25
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.23,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 384,
+    "PASS": 116,
+    "RETURN": 70,
+    "CRUISE": 250
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.8,
+   "seed": 1,
+   "s0": 6.0,
+   "passes": 3,
+   "pass_times": [
+    18.0,
+    48.1,
+    78.25
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.23,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 384,
+    "PASS": 116,
+    "RETURN": 70,
+    "CRUISE": 250
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.0,
+   "seed": 1,
+   "s0": 6.0,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.536,
+   "wall_ego": 0.175,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.4,
+   "seed": 1,
+   "s0": 6.0,
+   "passes": 3,
+   "pass_times": [
+    14.75,
+    37.35,
+    60.6
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.228,
+   "wall_ego": 0.155,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 345,
+    "PASS": 115,
+    "RETURN": 53,
+    "CRUISE": 307
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.8,
+   "seed": 1,
+   "s0": 6.0,
+   "passes": 4,
+   "pass_times": [
+    13.6,
+    36.7,
+    59.2,
+    82.05
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.202,
+   "wall_ego": 0.155,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 242,
+    "PASS": 115,
+    "RETURN": 97,
+    "CRUISE": 366
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.0,
+   "seed": 1,
+   "s0": 6.0,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.544,
+   "wall_ego": 0.181,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.4,
+   "seed": 1,
+   "s0": 6.0,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.544,
+   "wall_ego": 0.181,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.8,
+   "seed": 1,
+   "s0": 6.0,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.544,
+   "wall_ego": 0.181,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.6,
+   "ego": 1.0,
+   "seed": 1,
+   "s0": 6.0,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.524,
+   "wall_ego": 0.175,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.6,
+   "ego": 1.4,
+   "seed": 1,
+   "s0": 6.0,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.524,
+   "wall_ego": 0.175,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.6,
+   "ego": 1.8,
+   "seed": 1,
+   "s0": 6.0,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.524,
+   "wall_ego": 0.175,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.0,
+   "seed": 2,
+   "s0": 7.3,
+   "passes": 2,
+   "pass_times": [
+    18.05,
+    63.5
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.246,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 560,
+    "PASS": 75,
+    "RETURN": 49,
+    "CRUISE": 136
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.4,
+   "seed": 2,
+   "s0": 7.3,
+   "passes": 2,
+   "pass_times": [
+    17.45,
+    62.8
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.241,
+   "wall_ego": 0.116,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 576,
+    "PASS": 60,
+    "RETURN": 48,
+    "CRUISE": 136
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.8,
+   "seed": 2,
+   "s0": 7.3,
+   "passes": 2,
+   "pass_times": [
+    17.25,
+    62.8
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.241,
+   "wall_ego": 0.116,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 576,
+    "PASS": 59,
+    "RETURN": 48,
+    "CRUISE": 137
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.0,
+   "seed": 2,
+   "s0": 7.3,
+   "passes": 1,
+   "pass_times": [
+    75.3
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.282,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 670,
+    "PASS": 49,
+    "RETURN": 19,
+    "CRUISE": 82
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.4,
+   "seed": 2,
+   "s0": 7.3,
+   "passes": 3,
+   "pass_times": [
+    13.3,
+    43.7,
+    73.8
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.216,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 400,
+    "PASS": 99,
+    "RETURN": 73,
+    "CRUISE": 248
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.8,
+   "seed": 2,
+   "s0": 7.3,
+   "passes": 3,
+   "pass_times": [
+    13.3,
+    43.8,
+    73.9
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.216,
+   "wall_ego": 0.116,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 400,
+    "PASS": 100,
+    "RETURN": 71,
+    "CRUISE": 249
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.0,
+   "seed": 2,
+   "s0": 7.3,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.538,
+   "wall_ego": 0.181,
+   "wall_lead": 0.155,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.4,
+   "seed": 2,
+   "s0": 7.3,
+   "passes": 4,
+   "pass_times": [
+    11.25,
+    34.2,
+    56.75,
+    79.7
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.202,
+   "wall_ego": 0.133,
+   "wall_lead": 0.155,
+   "stops": {},
+   "modes": {
+    "PASS": 148,
+    "RETURN": 79,
+    "CRUISE": 385,
+    "FOLLOW": 208
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.8,
+   "seed": 2,
+   "s0": 7.3,
+   "passes": 4,
+   "pass_times": [
+    10.75,
+    33.1,
+    56.3,
+    78.5
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.188,
+   "wall_ego": 0.155,
+   "wall_lead": 0.155,
+   "stops": {},
+   "modes": {
+    "PASS": 114,
+    "RETURN": 99,
+    "CRUISE": 395,
+    "FOLLOW": 212
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.0,
+   "seed": 2,
+   "s0": 7.3,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.552,
+   "wall_ego": 0.199,
+   "wall_lead": 0.155,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.4,
+   "seed": 2,
+   "s0": 7.3,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.552,
+   "wall_ego": 0.199,
+   "wall_lead": 0.155,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.8,
+   "seed": 2,
+   "s0": 7.3,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.552,
+   "wall_ego": 0.199,
+   "wall_lead": 0.155,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.6,
+   "ego": 1.0,
+   "seed": 2,
+   "s0": 7.3,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.526,
+   "wall_ego": 0.175,
+   "wall_lead": 0.155,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.6,
+   "ego": 1.4,
+   "seed": 2,
+   "s0": 7.3,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.526,
+   "wall_ego": 0.175,
+   "wall_lead": 0.155,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.6,
+   "ego": 1.8,
+   "seed": 2,
+   "s0": 7.3,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.526,
+   "wall_ego": 0.175,
+   "wall_lead": 0.155,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.0,
+   "seed": 3,
+   "s0": 8.6,
+   "passes": 2,
+   "pass_times": [
+    11.9,
+    57.65
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.266,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 561,
+    "PASS": 74,
+    "RETURN": 49,
+    "CRUISE": 136
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.4,
+   "seed": 3,
+   "s0": 8.6,
+   "passes": 2,
+   "pass_times": [
+    11.25,
+    56.95
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.253,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 575,
+    "PASS": 59,
+    "RETURN": 47,
+    "CRUISE": 139
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.2,
+   "ego": 1.8,
+   "seed": 3,
+   "s0": 8.6,
+   "passes": 2,
+   "pass_times": [
+    11.35,
+    56.95
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.253,
+   "wall_ego": 0.125,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 576,
+    "PASS": 59,
+    "RETURN": 47,
+    "CRUISE": 138
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.0,
+   "seed": 3,
+   "s0": 8.6,
+   "passes": 1,
+   "pass_times": [
+    40.95
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.222,
+   "wall_ego": 0.155,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 670,
+    "PASS": 48,
+    "RETURN": 20,
+    "CRUISE": 82
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.4,
+   "seed": 3,
+   "s0": 8.6,
+   "passes": 3,
+   "pass_times": [
+    9.8,
+    39.9,
+    69.95
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.246,
+   "wall_ego": 0.116,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "PASS": 86,
+    "RETURN": 72,
+    "CRUISE": 249,
+    "FOLLOW": 413
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.3,
+   "ego": 1.8,
+   "seed": 3,
+   "s0": 8.6,
+   "passes": 3,
+   "pass_times": [
+    9.8,
+    39.9,
+    69.95
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.246,
+   "wall_ego": 0.116,
+   "wall_lead": 0.175,
+   "stops": {},
+   "modes": {
+    "PASS": 86,
+    "RETURN": 72,
+    "CRUISE": 249,
+    "FOLLOW": 413
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.0,
+   "seed": 3,
+   "s0": 8.6,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.542,
+   "wall_ego": 0.199,
+   "wall_lead": 0.155,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.4,
+   "seed": 3,
+   "s0": 8.6,
+   "passes": 3,
+   "pass_times": [
+    31.75,
+    54.35,
+    76.9
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.238,
+   "wall_ego": 0.125,
+   "wall_lead": 0.155,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 347,
+    "PASS": 115,
+    "RETURN": 51,
+    "CRUISE": 307
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.4,
+   "ego": 1.8,
+   "seed": 3,
+   "s0": 8.6,
+   "passes": 3,
+   "pass_times": [
+    31.15,
+    53.8,
+    76.2
+   ],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.23,
+   "wall_ego": 0.125,
+   "wall_lead": 0.155,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 352,
+    "PASS": 100,
+    "RETURN": 62,
+    "CRUISE": 306
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.0,
+   "seed": 3,
+   "s0": 8.6,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.542,
+   "wall_ego": 0.175,
+   "wall_lead": 0.125,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.4,
+   "seed": 3,
+   "s0": 8.6,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.542,
+   "wall_ego": 0.175,
+   "wall_lead": 0.125,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.5,
+   "ego": 1.8,
+   "seed": 3,
+   "s0": 8.6,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.542,
+   "wall_ego": 0.175,
+   "wall_lead": 0.125,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.6,
+   "ego": 1.0,
+   "seed": 3,
+   "s0": 8.6,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.536,
+   "wall_ego": 0.181,
+   "wall_lead": 0.125,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.6,
+   "ego": 1.4,
+   "seed": 3,
+   "s0": 8.6,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.536,
+   "wall_ego": 0.181,
+   "wall_lead": 0.125,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  },
+  {
+   "lead": 0.6,
+   "ego": 1.8,
+   "seed": 3,
+   "s0": 8.6,
+   "passes": 0,
+   "pass_times": [],
+   "collisions": 0,
+   "first_collision_t": null,
+   "min_pair": 0.536,
+   "wall_ego": 0.181,
+   "wall_lead": 0.125,
+   "stops": {},
+   "modes": {
+    "FOLLOW": 820
+   },
+   "notes": [],
+   "errors": []
+  }
+ ]
+}

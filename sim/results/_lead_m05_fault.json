@@ -1,0 +1,183 @@
+{
+ "tag": "after",
+ "mode": "fault",
+ "options": {
+  "jobs": "8",
+  "reps": "5",
+  "lead": "0.2,0.3,0.4",
+  "ego": "1.0,1.4,1.8",
+  "seeds": "1,2,3"
+ },
+ "rows": [
+  {
+   "name": "快：後車定位跳動 0.4 m（14.5~15.5 s）",
+   "passes": 3,
+   "pass_times": [
+    13.6,
+    59.15,
+    82.15
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.132,
+   "min_wall_m": {
+    "lead": 0.155,
+    "ego": 0.116
+   },
+   "node_errors": [],
+   "stop_reasons": {
+    "ego_localization_settling": 28,
+    "follow_wait": 16,
+    "ego=localization_jump; opponent=valid": 4,
+    "no_timely_plan": 1
+   },
+   "min_front_clear_cruise": 0.123,
+   "min_front_cruise": 1.1,
+   "min_lead_v_cmd_cruise": 0.4,
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "name": "快：後車定位跳動 0.4 m（14.5~15.5 s）",
+   "passes": 3,
+   "pass_times": [
+    14.0,
+    59.3,
+    81.85
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.086,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.116
+   },
+   "node_errors": [],
+   "stop_reasons": {
+    "ego_localization_settling": 28,
+    "follow_wait": 16,
+    "ego=localization_jump; opponent=valid": 4,
+    "no_timely_plan": 1
+   },
+   "min_front_clear_cruise": 0.077,
+   "min_front_cruise": 1.18,
+   "min_lead_v_cmd_cruise": 0.4,
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "name": "快：後車定位跳動 0.4 m（14.5~15.5 s）",
+   "passes": 3,
+   "pass_times": [
+    13.65,
+    59.5,
+    82.6
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.182,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.125
+   },
+   "node_errors": [],
+   "stop_reasons": {
+    "ego_localization_settling": 28,
+    "follow_wait": 16,
+    "ego=localization_jump; opponent=valid": 4,
+    "no_timely_plan": 1
+   },
+   "min_front_clear_cruise": 0.123,
+   "min_front_cruise": 1.06,
+   "min_lead_v_cmd_cruise": 0.4,
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "name": "快：後車定位跳動 0.4 m（14.5~15.5 s）",
+   "passes": 1,
+   "pass_times": [
+    14.3
+   ],
+   "collisions": [
+    "ego 撞牆"
+   ],
+   "first_collision_t": 15.650000000000087,
+   "min_pair_m": 0.233,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": -0.025
+   },
+   "node_errors": [],
+   "stop_reasons": {
+    "yield": 724,
+    "ego_localization_settling": 19,
+    "ego=localization_jump; opponent=valid": 2,
+    "no_timely_plan": 1
+   },
+   "min_front_clear_cruise": 0.14,
+   "min_front_cruise": null,
+   "min_lead_v_cmd_cruise": 0.4,
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  },
+  {
+   "name": "快：後車定位跳動 0.4 m（14.5~15.5 s）",
+   "passes": 3,
+   "pass_times": [
+    13.7,
+    59.2,
+    82.25
+   ],
+   "collisions": [],
+   "first_collision_t": null,
+   "min_pair_m": 0.188,
+   "min_wall_m": {
+    "lead": 0.175,
+    "ego": 0.075
+   },
+   "node_errors": [],
+   "stop_reasons": {
+    "ego_localization_settling": 28,
+    "follow_wait": 15,
+    "ego=localization_jump; opponent=valid": 4,
+    "no_timely_plan": 1
+   },
+   "min_front_clear_cruise": 0.133,
+   "min_front_cruise": 1.1,
+   "min_lead_v_cmd_cruise": 0.4,
+   "lead_modes": {
+    "cruise": 439
+   },
+   "lead_stops": 0,
+   "lead_stop_t": [],
+   "lead_stop_reasons": {},
+   "lead_not_cruise": 0,
+   "lead_slow": 0
+  }
+ ]
+}

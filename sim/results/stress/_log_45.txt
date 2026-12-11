@@ -1,0 +1,4 @@
+[car_lead] Pure Pursuit 路線：C:\Users\user\Desktop\two-vehicle-communication-main\yahboom_20261210\20261210_car\map\map_20261210_1737_centerline_overtake.csv（後車超車地圖匯出的路線）
+[car_overtake] 地圖資產 C:\Users\user\Desktop\two-vehicle-communication-main\yahboom_20261210\20261210_car\map\overtake_maps\map_20261210_1737_cw_smooth\v1（SHA 915c00194c28…）
+[car_overtake] 前車用的路線：C:\Users\user\Desktop\two-vehicle-communication-main\yahboom_20261210\20261210_car\map\map_20261210_1737_centerline_overtake.csv（s = 8.3 ~ 1.6 m 往右靠最多 0.25 m，其餘走參考線）
+locnoise_ego_L0.4_E1.4: passes=3 coll=[] min_pair=0.136 wall(e/l)=0.025/0.175 vmax=1.4 stop=0.0 perm=False ep=2 aborts={} fired=[] (25s)
